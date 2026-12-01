@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = { "pynecore_biquote" = "src/pynecore_biquote" }
+packages.find = { where = ["src"] }
+
+[tool.setuptools.package-data]
+pynecore_biquote = ["biquote_symbols.json"]
+
+[project]
+name = "pynesys-pynecore-biquote"
+version = "0.9.0"
+description = "Biquote market data (forex, indices, commodities) integration for PyneCore"
+authors = [{ name = "PYNESYS LLC", email = "hello@pynesys.com" }]
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+dependencies = ["pynesys-pynecore>=6.16.1", "httpx", "websockets"]
+
+[project.urls]
+"Homepage" = "https://pynecore.org"
+"Repository" = "https://github.com/PyneSys/pynecore-plugin-biquote"
+"Documentation" = "https://pynecore.org/docs"
+"Issues" = "https://github.com/PyneSys/pynecore-plugin-biquote/issues"
+
+# Social
+"X" = "https://x.com/pynesys"
+"Discord" = "https://discord.pynesys.io"
+
+[project.entry-points."pyne.plugin"]
+biquote = "pynecore_biquote:Biquote"

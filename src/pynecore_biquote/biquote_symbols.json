@@ -1,0 +1,2852 @@
+{
+ "measured": "2026-11-30",
+ "profiles": {
+  "week_01": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "sun",
+     "17:00",
+     "fri",
+     "17:00"
+    ]
+   ]
+  },
+  "week_02": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "sun",
+     "18:00",
+     "mon",
+     "17:00"
+    ],
+    [
+     "mon",
+     "18:00",
+     "tue",
+     "17:00"
+    ],
+    [
+     "tue",
+     "18:00",
+     "wed",
+     "17:00"
+    ],
+    [
+     "wed",
+     "18:00",
+     "thu",
+     "17:00"
+    ],
+    [
+     "thu",
+     "18:00",
+     "fri",
+     "17:00"
+    ]
+   ]
+  },
+  "week_03": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "sun",
+     "18:00",
+     "fri",
+     "17:00"
+    ]
+   ]
+  },
+  "week_04": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "sun",
+     "18:00",
+     "mon",
+     "17:00"
+    ],
+    [
+     "mon",
+     "18:00",
+     "tue",
+     "17:00"
+    ],
+    [
+     "tue",
+     "18:00",
+     "wed",
+     "17:00"
+    ],
+    [
+     "wed",
+     "18:00",
+     "thu",
+     "17:00"
+    ],
+    [
+     "thu",
+     "18:00",
+     "fri",
+     "16:00"
+    ]
+   ]
+  },
+  "week_05": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "sun",
+     "19:00",
+     "fri",
+     "17:00"
+    ]
+   ]
+  },
+  "week_06": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "sun",
+     "20:00",
+     "mon",
+     "14:00"
+    ],
+    [
+     "mon",
+     "20:00",
+     "tue",
+     "14:00"
+    ],
+    [
+     "tue",
+     "20:00",
+     "wed",
+     "14:00"
+    ],
+    [
+     "wed",
+     "20:00",
+     "thu",
+     "14:00"
+    ],
+    [
+     "thu",
+     "20:00",
+     "fri",
+     "14:00"
+    ]
+   ]
+  },
+  "week_07": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "mon",
+     "01:00",
+     "mon",
+     "11:00"
+    ],
+    [
+     "tue",
+     "01:00",
+     "tue",
+     "11:00"
+    ],
+    [
+     "wed",
+     "01:00",
+     "wed",
+     "11:00"
+    ],
+    [
+     "thu",
+     "01:00",
+     "thu",
+     "11:00"
+    ],
+    [
+     "fri",
+     "01:00",
+     "fri",
+     "11:00"
+    ]
+   ]
+  },
+  "week_08": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "sun",
+     "18:00",
+     "fri",
+     "18:00"
+    ]
+   ]
+  },
+  "week_09": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "sun",
+     "17:00",
+     "fri",
+     "15:00"
+    ]
+   ]
+  },
+  "week_10": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "sun",
+     "17:00",
+     "mon",
+     "15:00"
+    ],
+    [
+     "mon",
+     "16:00",
+     "tue",
+     "15:00"
+    ],
+    [
+     "tue",
+     "16:00",
+     "wed",
+     "15:00"
+    ],
+    [
+     "wed",
+     "16:00",
+     "thu",
+     "15:00"
+    ],
+    [
+     "thu",
+     "16:00",
+     "fri",
+     "17:00"
+    ]
+   ]
+  },
+  "week_11": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "sun",
+     "20:00",
+     "fri",
+     "17:00"
+    ]
+   ]
+  },
+  "week_12": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "sun",
+     "18:00",
+     "mon",
+     "17:00"
+    ],
+    [
+     "mon",
+     "20:00",
+     "tue",
+     "17:00"
+    ],
+    [
+     "tue",
+     "20:00",
+     "wed",
+     "17:00"
+    ],
+    [
+     "wed",
+     "20:00",
+     "thu",
+     "17:00"
+    ],
+    [
+     "thu",
+     "20:00",
+     "fri",
+     "17:00"
+    ]
+   ]
+  },
+  "week_13": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "mon",
+     "00:00",
+     "thu",
+     "23:59:59"
+    ],
+    [
+     "fri",
+     "01:00",
+     "fri",
+     "17:00"
+    ],
+    [
+     "sun",
+     "21:00",
+     "sun",
+     "22:00"
+    ]
+   ]
+  },
+  "week_14": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "mon",
+     "02:00",
+     "mon",
+     "03:00"
+    ],
+    [
+     "mon",
+     "05:00",
+     "mon",
+     "06:00"
+    ],
+    [
+     "mon",
+     "07:00",
+     "mon",
+     "18:00"
+    ],
+    [
+     "tue",
+     "02:00",
+     "tue",
+     "03:00"
+    ],
+    [
+     "tue",
+     "05:00",
+     "tue",
+     "06:00"
+    ],
+    [
+     "tue",
+     "07:00",
+     "tue",
+     "18:00"
+    ],
+    [
+     "wed",
+     "02:00",
+     "wed",
+     "03:00"
+    ],
+    [
+     "wed",
+     "05:00",
+     "wed",
+     "06:00"
+    ],
+    [
+     "wed",
+     "07:00",
+     "wed",
+     "18:00"
+    ],
+    [
+     "thu",
+     "02:00",
+     "thu",
+     "03:00"
+    ],
+    [
+     "thu",
+     "05:00",
+     "thu",
+     "06:00"
+    ],
+    [
+     "thu",
+     "07:00",
+     "thu",
+     "18:00"
+    ],
+    [
+     "fri",
+     "00:00",
+     "fri",
+     "01:00"
+    ],
+    [
+     "fri",
+     "02:00",
+     "fri",
+     "17:00"
+    ],
+    [
+     "sun",
+     "18:00",
+     "sun",
+     "21:00"
+    ]
+   ]
+  },
+  "week_15": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "mon",
+     "03:00",
+     "mon",
+     "04:00"
+    ],
+    [
+     "mon",
+     "05:00",
+     "mon",
+     "18:00"
+    ],
+    [
+     "tue",
+     "03:00",
+     "tue",
+     "04:00"
+    ],
+    [
+     "tue",
+     "05:00",
+     "tue",
+     "18:00"
+    ],
+    [
+     "wed",
+     "03:00",
+     "wed",
+     "04:00"
+    ],
+    [
+     "wed",
+     "05:00",
+     "wed",
+     "18:00"
+    ],
+    [
+     "thu",
+     "03:00",
+     "thu",
+     "04:00"
+    ],
+    [
+     "thu",
+     "05:00",
+     "thu",
+     "18:00"
+    ],
+    [
+     "fri",
+     "03:00",
+     "fri",
+     "16:00"
+    ]
+   ]
+  },
+  "week_16": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "sun",
+     "16:00",
+     "mon",
+     "13:00"
+    ],
+    [
+     "mon",
+     "14:00",
+     "tue",
+     "13:00"
+    ],
+    [
+     "tue",
+     "14:00",
+     "wed",
+     "13:00"
+    ],
+    [
+     "wed",
+     "14:00",
+     "thu",
+     "13:00"
+    ],
+    [
+     "thu",
+     "14:00",
+     "fri",
+     "16:00"
+    ]
+   ]
+  },
+  "week_17": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "mon",
+     "02:00",
+     "mon",
+     "03:00"
+    ],
+    [
+     "mon",
+     "08:00",
+     "mon",
+     "13:00"
+    ],
+    [
+     "mon",
+     "17:00",
+     "mon",
+     "18:00"
+    ],
+    [
+     "tue",
+     "02:00",
+     "tue",
+     "03:00"
+    ],
+    [
+     "tue",
+     "08:00",
+     "tue",
+     "13:00"
+    ],
+    [
+     "tue",
+     "17:00",
+     "tue",
+     "18:00"
+    ],
+    [
+     "wed",
+     "02:00",
+     "wed",
+     "03:00"
+    ],
+    [
+     "wed",
+     "08:00",
+     "wed",
+     "13:00"
+    ],
+    [
+     "wed",
+     "17:00",
+     "wed",
+     "18:00"
+    ],
+    [
+     "thu",
+     "02:00",
+     "thu",
+     "03:00"
+    ],
+    [
+     "thu",
+     "08:00",
+     "thu",
+     "13:00"
+    ],
+    [
+     "thu",
+     "17:00",
+     "thu",
+     "18:00"
+    ],
+    [
+     "fri",
+     "01:00",
+     "fri",
+     "04:00"
+    ],
+    [
+     "fri",
+     "05:00",
+     "fri",
+     "14:00"
+    ]
+   ]
+  },
+  "week_18": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "mon",
+     "01:00",
+     "mon",
+     "18:00"
+    ],
+    [
+     "tue",
+     "01:00",
+     "tue",
+     "18:00"
+    ],
+    [
+     "wed",
+     "01:00",
+     "wed",
+     "18:00"
+    ],
+    [
+     "thu",
+     "01:00",
+     "thu",
+     "18:00"
+    ],
+    [
+     "fri",
+     "02:00",
+     "fri",
+     "17:00"
+    ]
+   ]
+  },
+  "week_19": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "mon",
+     "00:00",
+     "mon",
+     "01:00"
+    ],
+    [
+     "mon",
+     "07:00",
+     "mon",
+     "09:00"
+    ],
+    [
+     "mon",
+     "10:00",
+     "mon",
+     "11:00"
+    ],
+    [
+     "mon",
+     "14:00",
+     "mon",
+     "15:00"
+    ],
+    [
+     "tue",
+     "00:00",
+     "tue",
+     "01:00"
+    ],
+    [
+     "tue",
+     "07:00",
+     "tue",
+     "09:00"
+    ],
+    [
+     "tue",
+     "10:00",
+     "tue",
+     "11:00"
+    ],
+    [
+     "tue",
+     "14:00",
+     "tue",
+     "15:00"
+    ],
+    [
+     "wed",
+     "00:00",
+     "wed",
+     "01:00"
+    ],
+    [
+     "wed",
+     "07:00",
+     "wed",
+     "09:00"
+    ],
+    [
+     "wed",
+     "10:00",
+     "wed",
+     "11:00"
+    ],
+    [
+     "wed",
+     "14:00",
+     "wed",
+     "15:00"
+    ],
+    [
+     "thu",
+     "00:00",
+     "thu",
+     "01:00"
+    ],
+    [
+     "thu",
+     "07:00",
+     "thu",
+     "09:00"
+    ],
+    [
+     "thu",
+     "10:00",
+     "thu",
+     "11:00"
+    ],
+    [
+     "thu",
+     "14:00",
+     "thu",
+     "15:00"
+    ],
+    [
+     "fri",
+     "00:00",
+     "fri",
+     "03:00"
+    ],
+    [
+     "fri",
+     "04:00",
+     "fri",
+     "06:00"
+    ],
+    [
+     "fri",
+     "07:00",
+     "fri",
+     "17:00"
+    ],
+    [
+     "sun",
+     "21:00",
+     "sun",
+     "22:00"
+    ]
+   ]
+  },
+  "week_20": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "sun",
+     "18:00",
+     "mon",
+     "11:00"
+    ],
+    [
+     "mon",
+     "17:00",
+     "tue",
+     "11:00"
+    ],
+    [
+     "tue",
+     "17:00",
+     "wed",
+     "11:00"
+    ],
+    [
+     "wed",
+     "17:00",
+     "thu",
+     "11:00"
+    ],
+    [
+     "thu",
+     "17:00",
+     "fri",
+     "10:00"
+    ],
+    [
+     "fri",
+     "11:00",
+     "fri",
+     "17:00"
+    ]
+   ]
+  },
+  "week_21": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "sun",
+     "20:00",
+     "mon",
+     "14:00"
+    ],
+    [
+     "mon",
+     "15:00",
+     "tue",
+     "14:00"
+    ],
+    [
+     "tue",
+     "15:00",
+     "wed",
+     "14:00"
+    ],
+    [
+     "wed",
+     "15:00",
+     "thu",
+     "14:00"
+    ],
+    [
+     "thu",
+     "15:00",
+     "fri",
+     "17:00"
+    ],
+    [
+     "sun",
+     "18:00",
+     "sun",
+     "19:00"
+    ]
+   ]
+  },
+  "week_22": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "mon",
+     "03:00",
+     "mon",
+     "11:00"
+    ],
+    [
+     "tue",
+     "03:00",
+     "tue",
+     "11:00"
+    ],
+    [
+     "wed",
+     "03:00",
+     "wed",
+     "11:00"
+    ],
+    [
+     "thu",
+     "03:00",
+     "thu",
+     "11:00"
+    ],
+    [
+     "fri",
+     "03:00",
+     "fri",
+     "13:00"
+    ],
+    [
+     "fri",
+     "15:00",
+     "fri",
+     "16:00"
+    ]
+   ]
+  },
+  "week_23": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "sun",
+     "23:00",
+     "mon",
+     "04:00"
+    ],
+    [
+     "mon",
+     "05:00",
+     "mon",
+     "09:00"
+    ],
+    [
+     "mon",
+     "16:00",
+     "mon",
+     "19:00"
+    ],
+    [
+     "mon",
+     "23:00",
+     "tue",
+     "04:00"
+    ],
+    [
+     "tue",
+     "05:00",
+     "tue",
+     "09:00"
+    ],
+    [
+     "tue",
+     "16:00",
+     "tue",
+     "19:00"
+    ],
+    [
+     "tue",
+     "23:00",
+     "wed",
+     "04:00"
+    ],
+    [
+     "wed",
+     "05:00",
+     "wed",
+     "09:00"
+    ],
+    [
+     "wed",
+     "16:00",
+     "wed",
+     "19:00"
+    ],
+    [
+     "wed",
+     "23:00",
+     "thu",
+     "04:00"
+    ],
+    [
+     "thu",
+     "05:00",
+     "thu",
+     "09:00"
+    ],
+    [
+     "thu",
+     "16:00",
+     "thu",
+     "19:00"
+    ],
+    [
+     "thu",
+     "23:00",
+     "fri",
+     "03:00"
+    ],
+    [
+     "fri",
+     "04:00",
+     "fri",
+     "05:00"
+    ],
+    [
+     "fri",
+     "06:00",
+     "fri",
+     "07:00"
+    ],
+    [
+     "fri",
+     "09:00",
+     "fri",
+     "10:00"
+    ],
+    [
+     "fri",
+     "16:00",
+     "fri",
+     "17:00"
+    ],
+    [
+     "sun",
+     "18:00",
+     "sun",
+     "19:00"
+    ],
+    [
+     "sun",
+     "21:00",
+     "sun",
+     "22:00"
+    ]
+   ]
+  },
+  "week_24": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "mon",
+     "02:00",
+     "mon",
+     "09:00"
+    ],
+    [
+     "mon",
+     "21:00",
+     "mon",
+     "22:00"
+    ],
+    [
+     "tue",
+     "02:00",
+     "tue",
+     "09:00"
+    ],
+    [
+     "tue",
+     "21:00",
+     "tue",
+     "22:00"
+    ],
+    [
+     "wed",
+     "02:00",
+     "wed",
+     "09:00"
+    ],
+    [
+     "wed",
+     "21:00",
+     "wed",
+     "22:00"
+    ],
+    [
+     "thu",
+     "02:00",
+     "thu",
+     "09:00"
+    ],
+    [
+     "thu",
+     "21:00",
+     "thu",
+     "22:00"
+    ],
+    [
+     "fri",
+     "01:00",
+     "fri",
+     "09:00"
+    ],
+    [
+     "fri",
+     "13:00",
+     "fri",
+     "14:00"
+    ],
+    [
+     "sun",
+     "19:00",
+     "sun",
+     "20:00"
+    ],
+    [
+     "sun",
+     "21:00",
+     "sun",
+     "22:00"
+    ]
+   ]
+  },
+  "week_25": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "sun",
+     "17:00",
+     "mon",
+     "16:00"
+    ],
+    [
+     "mon",
+     "17:00",
+     "tue",
+     "16:00"
+    ],
+    [
+     "tue",
+     "17:00",
+     "wed",
+     "16:00"
+    ],
+    [
+     "wed",
+     "17:00",
+     "thu",
+     "16:00"
+    ],
+    [
+     "thu",
+     "17:00",
+     "fri",
+     "16:00"
+    ]
+   ]
+  }
+ },
+ "symbols": {
+  "AUDCAD": {
+   "type": "forex",
+   "description": "Australian Dollar vs Canadian Dollar",
+   "currency": "CAD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "AUD",
+   "profile": "week_01"
+  },
+  "AUDCHF": {
+   "type": "forex",
+   "description": "Australian Dollar vs Swiss Franc",
+   "currency": "CHF",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "AUD",
+   "profile": "week_01"
+  },
+  "AUDCZK": {
+   "type": "forex",
+   "description": "Australian Dollar vs Czech Koruna",
+   "currency": "CZK",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "AUD",
+   "profile": "week_01"
+  },
+  "AUDDKK": {
+   "type": "forex",
+   "description": "Australian Dollar vs Danish Krona",
+   "currency": "DKK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "AUD",
+   "profile": "week_01"
+  },
+  "AUDHUF": {
+   "type": "forex",
+   "description": "Australian Dollar vs Forint",
+   "currency": "HUF",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "AUD",
+   "profile": "week_03"
+  },
+  "AUDJPY": {
+   "type": "forex",
+   "description": "Australian Dollar vs Japanese Yen",
+   "currency": "JPY",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "AUD",
+   "profile": "week_01"
+  },
+  "AUDMXN": {
+   "type": "forex",
+   "description": "Australian Dollar vs Mexican Peso",
+   "currency": "MXN",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "AUD",
+   "profile": "week_01"
+  },
+  "AUDNOK": {
+   "type": "forex",
+   "description": "Australian Dollar vs Norwegian Krona",
+   "currency": "NOK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "AUD",
+   "profile": "week_01"
+  },
+  "AUDNZD": {
+   "type": "forex",
+   "description": "Australian Dollar vs New Zealand Dollar",
+   "currency": "NZD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "AUD",
+   "profile": "week_01"
+  },
+  "AUDPLN": {
+   "type": "forex",
+   "description": "Australian Dollar vs Zloty",
+   "currency": "PLN",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "AUD",
+   "profile": "week_01"
+  },
+  "AUDSEK": {
+   "type": "forex",
+   "description": "Australian Dollar vs Swedish Krona",
+   "currency": "SEK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "AUD",
+   "profile": "week_01"
+  },
+  "AUDSGD": {
+   "type": "forex",
+   "description": "Australian Dollar vs Singapore Dollar",
+   "currency": "SGD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "AUD",
+   "profile": "week_01"
+  },
+  "AUDTRY": {
+   "type": "forex",
+   "description": "Australian Dollar vs New Turkish Lira",
+   "currency": "TRY",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "AUD",
+   "profile": "week_01"
+  },
+  "AUDUSD": {
+   "type": "forex",
+   "description": "Australian Dollar vs US Dollar",
+   "currency": "USD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "AUD",
+   "profile": "week_01"
+  },
+  "AUDZAR": {
+   "type": "forex",
+   "description": "Australian Dollar vs South African Rand",
+   "currency": "ZAR",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "AUD",
+   "profile": "week_01"
+  },
+  "AUS200": {
+   "type": "index",
+   "description": "Australia S&P ASX 200 Index",
+   "currency": "AUD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "week_04"
+  },
+  "CADCHF": {
+   "type": "forex",
+   "description": "Canadian Dollar vs Swiss Franc",
+   "currency": "CHF",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "CAD",
+   "profile": "week_01"
+  },
+  "CADCZK": {
+   "type": "forex",
+   "description": "Canadian Dollar vs Czech Koruna",
+   "currency": "CZK",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "CAD",
+   "profile": "week_01"
+  },
+  "CADJPY": {
+   "type": "forex",
+   "description": "Canadian Dollar vs Japanese Yen",
+   "currency": "JPY",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "CAD",
+   "profile": "week_01"
+  },
+  "CADMXN": {
+   "type": "forex",
+   "description": "Canadian Dollar vs Mexican Peso",
+   "currency": "MXN",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "CAD",
+   "profile": "week_01"
+  },
+  "CADNOK": {
+   "type": "forex",
+   "description": "Canadian Dollar vs Norwegian Krona",
+   "currency": "NOK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "CAD",
+   "profile": "week_01"
+  },
+  "CADPLN": {
+   "type": "forex",
+   "description": "Canadian Dollar vs Zloty",
+   "currency": "PLN",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "CAD",
+   "profile": "week_01"
+  },
+  "CADTRY": {
+   "type": "forex",
+   "description": "Canadian Dollar vs New Turkish Lira",
+   "currency": "TRY",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "CAD",
+   "profile": "week_01"
+  },
+  "CHFDKK": {
+   "type": "forex",
+   "description": "Swiss Franc vs Danish Krona",
+   "currency": "DKK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "CHF",
+   "profile": "week_01"
+  },
+  "CHFHUF": {
+   "type": "forex",
+   "description": "Swiss Franc vs Forint",
+   "currency": "HUF",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "CHF",
+   "profile": "week_03"
+  },
+  "CHFJPY": {
+   "type": "forex",
+   "description": "Swiss Franc vs Japanese Yen",
+   "currency": "JPY",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "CHF",
+   "profile": "week_01"
+  },
+  "CHFMXN": {
+   "type": "forex",
+   "description": "Swiss Franc vs Mexican Peso",
+   "currency": "MXN",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "CHF",
+   "profile": "week_01"
+  },
+  "CHFNOK": {
+   "type": "forex",
+   "description": "Swiss Franc vs Norwegian Krona",
+   "currency": "NOK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "CHF",
+   "profile": "week_01"
+  },
+  "CHFPLN": {
+   "type": "forex",
+   "description": "Swiss Franc vs Zloty",
+   "currency": "PLN",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "CHF",
+   "profile": "week_01"
+  },
+  "CHFSEK": {
+   "type": "forex",
+   "description": "Swiss Franc vs Swedish Krona",
+   "currency": "SEK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "CHF",
+   "profile": "week_01"
+  },
+  "CHFSGD": {
+   "type": "forex",
+   "description": "Swiss Franc vs Singapore Dollar",
+   "currency": "SGD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "CHF",
+   "profile": "week_01"
+  },
+  "CHFTRY": {
+   "type": "forex",
+   "description": "Swiss Franc vs New Turkish Lira",
+   "currency": "TRY",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "CHF",
+   "profile": "week_01"
+  },
+  "CHFZAR": {
+   "type": "forex",
+   "description": "Swiss Franc vs South African Rand",
+   "currency": "ZAR",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "CHF",
+   "profile": "week_01"
+  },
+  "CZKPLN": {
+   "type": "forex",
+   "description": "Czech Koruna vs Zloty",
+   "currency": "PLN",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "CZK",
+   "profile": "week_01"
+  },
+  "DE30": {
+   "type": "index",
+   "description": "Germany 30 Index",
+   "currency": "EUR",
+   "mintick": 0.1,
+   "pricescale": 10,
+   "pointvalue": 1.0,
+   "profile": "week_04"
+  },
+  "DKKCZK": {
+   "type": "forex",
+   "description": "Danish Krona vs Czech Koruna",
+   "currency": "CZK",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "DKK",
+   "profile": "week_01"
+  },
+  "DKKHUF": {
+   "type": "forex",
+   "description": "Danish Krona vs Forint",
+   "currency": "HUF",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "DKK",
+   "profile": "week_03"
+  },
+  "DKKJPY": {
+   "type": "forex",
+   "description": "Danish Krona vs Japanese Yen",
+   "currency": "JPY",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "DKK",
+   "profile": "week_01"
+  },
+  "DKKPLN": {
+   "type": "forex",
+   "description": "Danish Krona vs Zloty",
+   "currency": "PLN",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "DKK",
+   "profile": "week_01"
+  },
+  "DKKSGD": {
+   "type": "forex",
+   "description": "Danish Krona vs Singapore Dollar",
+   "currency": "SGD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "DKK",
+   "profile": "week_01"
+  },
+  "DKKZAR": {
+   "type": "forex",
+   "description": "Danish Krona vs South African Rand",
+   "currency": "ZAR",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "DKK",
+   "profile": "week_01"
+  },
+  "DXY": {
+   "type": "index",
+   "description": "US Dollar Index",
+   "currency": "USD",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "profile": "week_01"
+  },
+  "EURAUD": {
+   "type": "forex",
+   "description": "Euro vs Australian Dollar",
+   "currency": "AUD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "EUR",
+   "profile": "week_01"
+  },
+  "EURCAD": {
+   "type": "forex",
+   "description": "Euro vs Canadian Dollar",
+   "currency": "CAD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "EUR",
+   "profile": "week_01"
+  },
+  "EURCHF": {
+   "type": "forex",
+   "description": "Euro vs Swiss Franc",
+   "currency": "CHF",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "EUR",
+   "profile": "week_01"
+  },
+  "EURCZK": {
+   "type": "forex",
+   "description": "Euro vs Czech Koruna",
+   "currency": "CZK",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "EUR",
+   "profile": "week_01"
+  },
+  "EURDKK": {
+   "type": "forex",
+   "description": "Euro vs Danish Krona",
+   "currency": "DKK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "EUR",
+   "profile": "week_01"
+  },
+  "EURGBP": {
+   "type": "forex",
+   "description": "Euro vs Great Britain Pound",
+   "currency": "GBP",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "EUR",
+   "profile": "week_01"
+  },
+  "EURHKD": {
+   "type": "forex",
+   "description": "Euro vs Hong Kong Dollar",
+   "currency": "HKD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "EUR",
+   "profile": "week_01"
+  },
+  "EURHUF": {
+   "type": "forex",
+   "description": "Euro vs Forint",
+   "currency": "HUF",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "EUR",
+   "profile": "week_01"
+  },
+  "EURJPY": {
+   "type": "forex",
+   "description": "Euro vs Japanese Yen",
+   "currency": "JPY",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "EUR",
+   "profile": "week_01"
+  },
+  "EURMXN": {
+   "type": "forex",
+   "description": "Euro vs Mexican Peso",
+   "currency": "MXN",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "EUR",
+   "profile": "week_01"
+  },
+  "EURNOK": {
+   "type": "forex",
+   "description": "Euro vs Norwegian Krona",
+   "currency": "NOK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "EUR",
+   "profile": "week_01"
+  },
+  "EURNZD": {
+   "type": "forex",
+   "description": "Euro vs New Zealand Dollar",
+   "currency": "NZD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "EUR",
+   "profile": "week_01"
+  },
+  "EURPLN": {
+   "type": "forex",
+   "description": "Euro vs Zloty",
+   "currency": "PLN",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "EUR",
+   "profile": "week_01"
+  },
+  "EURSEK": {
+   "type": "forex",
+   "description": "Euro vs Swedish Krona",
+   "currency": "SEK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "EUR",
+   "profile": "week_01"
+  },
+  "EURSGD": {
+   "type": "forex",
+   "description": "Euro vs Singapore Dollar",
+   "currency": "SGD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "EUR",
+   "profile": "week_01"
+  },
+  "EURTRY": {
+   "type": "forex",
+   "description": "Euro vs New Turkish Lira",
+   "currency": "TRY",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "EUR",
+   "profile": "week_01"
+  },
+  "EURUSD": {
+   "type": "forex",
+   "description": "Euro / US Dollar",
+   "currency": "USD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "EUR",
+   "profile": "week_01"
+  },
+  "EURZAR": {
+   "type": "forex",
+   "description": "Euro vs South African Rand",
+   "currency": "ZAR",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "EUR",
+   "profile": "week_01"
+  },
+  "FR40": {
+   "type": "index",
+   "description": "France 40 Index",
+   "currency": "EUR",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "week_04"
+  },
+  "GBPAUD": {
+   "type": "forex",
+   "description": "Great Britain Pound vs Australian Dollar",
+   "currency": "AUD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "GBP",
+   "profile": "week_01"
+  },
+  "GBPCAD": {
+   "type": "forex",
+   "description": "Great Britain Pound vs Canadian Dollar",
+   "currency": "CAD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "GBP",
+   "profile": "week_01"
+  },
+  "GBPCHF": {
+   "type": "forex",
+   "description": "Great Britain Pound vs Swiss Franc",
+   "currency": "CHF",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "GBP",
+   "profile": "week_01"
+  },
+  "GBPCZK": {
+   "type": "forex",
+   "description": "Great Britain Pound vs Czech Koruna",
+   "currency": "CZK",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "GBP",
+   "profile": "week_01"
+  },
+  "GBPDKK": {
+   "type": "forex",
+   "description": "Great Britain Pound vs Danish Krona",
+   "currency": "DKK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "GBP",
+   "profile": "week_01"
+  },
+  "GBPHUF": {
+   "type": "forex",
+   "description": "Great Britain Pound vs Forint",
+   "currency": "HUF",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "GBP",
+   "profile": "week_03"
+  },
+  "GBPILS": {
+   "type": "forex",
+   "description": "Great Britain Pound vs New Israeli Shekel",
+   "currency": "ILS",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "GBP",
+   "profile": "week_07"
+  },
+  "GBPJPY": {
+   "type": "forex",
+   "description": "Great Britain Pound vs Japanese Yen",
+   "currency": "JPY",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "GBP",
+   "profile": "week_01"
+  },
+  "GBPMXN": {
+   "type": "forex",
+   "description": "Great Britain Pound vs Mexican Peso",
+   "currency": "MXN",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "GBP",
+   "profile": "week_01"
+  },
+  "GBPNOK": {
+   "type": "forex",
+   "description": "Great Britain Pound vs Norwegian Krona",
+   "currency": "NOK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "GBP",
+   "profile": "week_01"
+  },
+  "GBPNZD": {
+   "type": "forex",
+   "description": "Great Britain Pound vs New Zealand Dollar",
+   "currency": "NZD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "GBP",
+   "profile": "week_01"
+  },
+  "GBPPLN": {
+   "type": "forex",
+   "description": "Great Britain Pound vs Zloty",
+   "currency": "PLN",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "GBP",
+   "profile": "week_01"
+  },
+  "GBPSEK": {
+   "type": "forex",
+   "description": "Great Britain Pound vs Swedish Krona",
+   "currency": "SEK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "GBP",
+   "profile": "week_01"
+  },
+  "GBPSGD": {
+   "type": "forex",
+   "description": "Great Britain Pound vs Singapore Dollar",
+   "currency": "SGD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "GBP",
+   "profile": "week_01"
+  },
+  "GBPTRY": {
+   "type": "forex",
+   "description": "Great Britain Pound vs New Turkish Lira",
+   "currency": "TRY",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "GBP",
+   "profile": "week_01"
+  },
+  "GBPUSD": {
+   "type": "forex",
+   "description": "British Pound / US Dollar",
+   "currency": "USD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "GBP",
+   "profile": "week_01"
+  },
+  "GBPZAR": {
+   "type": "forex",
+   "description": "Great Britain Pound vs South African Rand",
+   "currency": "ZAR",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "GBP",
+   "profile": "week_01"
+  },
+  "HK50": {
+   "type": "index",
+   "description": "Hong Kong 50 Index",
+   "currency": "HKD",
+   "mintick": 0.1,
+   "pricescale": 10,
+   "pointvalue": 1.0,
+   "profile": "week_04"
+  },
+  "HKDJPY": {
+   "type": "forex",
+   "description": "Hong Kong Dollar vs Japanese Yen",
+   "currency": "JPY",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "HKD",
+   "profile": "week_09"
+  },
+  "HUFJPY": {
+   "type": "forex",
+   "description": "Forint vs Japanese Yen",
+   "currency": "JPY",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "HUF",
+   "profile": "week_03"
+  },
+  "JP225": {
+   "type": "index",
+   "description": "Japan 225 Index",
+   "currency": "JPY",
+   "mintick": 0.1,
+   "pricescale": 10,
+   "pointvalue": 1.0,
+   "profile": "week_02"
+  },
+  "MXNJPY": {
+   "type": "forex",
+   "description": "Mexican Peso vs Japanese Yen",
+   "currency": "JPY",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "MXN",
+   "profile": "week_01"
+  },
+  "NOKDKK": {
+   "type": "forex",
+   "description": "Norwegian Krona vs Danish Krona",
+   "currency": "DKK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "NOK",
+   "profile": "week_01"
+  },
+  "NOKJPY": {
+   "type": "forex",
+   "description": "Norwegian Krona vs Japanese Yen",
+   "currency": "JPY",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "NOK",
+   "profile": "week_01"
+  },
+  "NOKSEK": {
+   "type": "forex",
+   "description": "Norwegian Krona vs Swedish Krona",
+   "currency": "SEK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "NOK",
+   "profile": "week_01"
+  },
+  "NZDCAD": {
+   "type": "forex",
+   "description": "New Zealand Dollar vs Canadian Dollar",
+   "currency": "CAD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "NZD",
+   "profile": "week_01"
+  },
+  "NZDCHF": {
+   "type": "forex",
+   "description": "New Zealand Dollar vs Swiss Franc",
+   "currency": "CHF",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "NZD",
+   "profile": "week_01"
+  },
+  "NZDCZK": {
+   "type": "forex",
+   "description": "New Zealand Dollar vs Czech Koruna",
+   "currency": "CZK",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "NZD",
+   "profile": "week_01"
+  },
+  "NZDDKK": {
+   "type": "forex",
+   "description": "New Zealand Dollar vs Danish Krona",
+   "currency": "DKK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "NZD",
+   "profile": "week_01"
+  },
+  "NZDHUF": {
+   "type": "forex",
+   "description": "New Zealand Dollar vs Forint",
+   "currency": "HUF",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "NZD",
+   "profile": "week_03"
+  },
+  "NZDJPY": {
+   "type": "forex",
+   "description": "New Zealand Dollar vs Japanese Yen",
+   "currency": "JPY",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "NZD",
+   "profile": "week_01"
+  },
+  "NZDMXN": {
+   "type": "forex",
+   "description": "New Zealand Dollar vs Mexican Peso",
+   "currency": "MXN",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "NZD",
+   "profile": "week_01"
+  },
+  "NZDNOK": {
+   "type": "forex",
+   "description": "New Zealand Dollar vs Norwegian Krona",
+   "currency": "NOK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "NZD",
+   "profile": "week_01"
+  },
+  "NZDPLN": {
+   "type": "forex",
+   "description": "New Zealand Dollar vs Zloty",
+   "currency": "PLN",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "NZD",
+   "profile": "week_01"
+  },
+  "NZDSEK": {
+   "type": "forex",
+   "description": "New Zealand Dollar vs Swedish Krona",
+   "currency": "SEK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "NZD",
+   "profile": "week_01"
+  },
+  "NZDSGD": {
+   "type": "forex",
+   "description": "New Zealand Dollar vs Singapore Dollar",
+   "currency": "SGD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "NZD",
+   "profile": "week_01"
+  },
+  "NZDTRY": {
+   "type": "forex",
+   "description": "New Zealand Dollar vs New Turkish Lira",
+   "currency": "TRY",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "NZD",
+   "profile": "week_01"
+  },
+  "NZDUSD": {
+   "type": "forex",
+   "description": "New Zealand Dollar vs US Dollar",
+   "currency": "USD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "NZD",
+   "profile": "week_01"
+  },
+  "NZDZAR": {
+   "type": "forex",
+   "description": "New Zealand Dollar vs South African Rand",
+   "currency": "ZAR",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "NZD",
+   "profile": "week_01"
+  },
+  "PLNDKK": {
+   "type": "forex",
+   "description": "Zloty vs Danish Krona",
+   "currency": "DKK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "PLN",
+   "profile": "week_01"
+  },
+  "PLNHUF": {
+   "type": "forex",
+   "description": "Zloty vs Forint",
+   "currency": "HUF",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "PLN",
+   "profile": "week_03"
+  },
+  "PLNJPY": {
+   "type": "forex",
+   "description": "Zloty vs Japanese Yen",
+   "currency": "JPY",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "PLN",
+   "profile": "week_01"
+  },
+  "PLNSEK": {
+   "type": "forex",
+   "description": "Zloty vs Swedish Krona",
+   "currency": "SEK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "PLN",
+   "profile": "week_01"
+  },
+  "SEKDKK": {
+   "type": "forex",
+   "description": "Swedish Krona vs Danish Krona",
+   "currency": "DKK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "SEK",
+   "profile": "week_01"
+  },
+  "SEKJPY": {
+   "type": "forex",
+   "description": "Swedish Krona vs Japanese Yen",
+   "currency": "JPY",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "SEK",
+   "profile": "week_01"
+  },
+  "SEKPLN": {
+   "type": "forex",
+   "description": "Swedish Krona vs Romanian Leu New",
+   "currency": "PLN",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "SEK",
+   "profile": "week_01"
+  },
+  "SGDHKD": {
+   "type": "forex",
+   "description": "Singapore Dollar vs Hong Kong Dollar",
+   "currency": "HKD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "SGD",
+   "profile": "week_01"
+  },
+  "SGDJPY": {
+   "type": "forex",
+   "description": "Singapore Dollar vs Japanese Yen",
+   "currency": "JPY",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "SGD",
+   "profile": "week_02"
+  },
+  "STOXX50": {
+   "type": "index",
+   "description": "EU Stocks 50 Index",
+   "currency": "EUR",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "week_04"
+  },
+  "TRYDKK": {
+   "type": "forex",
+   "description": "New Turkish Lira vs Danish Krona",
+   "currency": "DKK",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "TRY",
+   "profile": "week_10"
+  },
+  "TRYJPY": {
+   "type": "forex",
+   "description": "New Turkish Lira vs Japanese Yen",
+   "currency": "JPY",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "TRY",
+   "profile": "week_11"
+  },
+  "TRYZAR": {
+   "type": "forex",
+   "description": "New Turkish Lira vs South African Rand",
+   "currency": "ZAR",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "TRY",
+   "profile": "week_01"
+  },
+  "UK100": {
+   "type": "index",
+   "description": "UK 100 Index",
+   "currency": "GBP",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "week_04"
+  },
+  "UKOIL": {
+   "type": "commodity",
+   "description": "Crude Oil Brent",
+   "currency": "USD",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "profile": "week_12"
+  },
+  "US30": {
+   "type": "index",
+   "description": "US Wall Street 30 Index",
+   "currency": "USD",
+   "mintick": 0.1,
+   "pricescale": 10,
+   "pointvalue": 1.0,
+   "profile": "week_02"
+  },
+  "US30_X10": {
+   "type": "index",
+   "description": "US Wall Street 30 Index",
+   "currency": "USD",
+   "mintick": 0.1,
+   "pricescale": 10,
+   "pointvalue": 1.0,
+   "profile": "week_02"
+  },
+  "US500": {
+   "type": "index",
+   "description": "US SPX 500 Index",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "week_02"
+  },
+  "US500_X100": {
+   "type": "index",
+   "description": "US SPX 500 Index",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "week_02"
+  },
+  "USDAED": {
+   "type": "forex",
+   "description": "US Dollar vs United Arab Emirates Dirham",
+   "currency": "AED",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_03"
+  },
+  "USDARS": {
+   "type": "forex",
+   "description": "US Dollar vs Argentine Peso",
+   "currency": "ARS",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_08"
+  },
+  "USDBGN": {
+   "type": "forex",
+   "description": "US Dollar vs Bulgarian Lev",
+   "currency": "BGN",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_13"
+  },
+  "USDBRL": {
+   "type": "forex",
+   "description": "US Dollar vs Brazilian Real",
+   "currency": "BRL",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_14"
+  },
+  "USDCAD": {
+   "type": "forex",
+   "description": "US Dollar vs Canadian Dollar",
+   "currency": "CAD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_01"
+  },
+  "USDCHF": {
+   "type": "forex",
+   "description": "US Dollar vs Swiss Franc",
+   "currency": "CHF",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_01"
+  },
+  "USDCLP": {
+   "type": "forex",
+   "description": "US Dollar vs Chilean Peso",
+   "currency": "CLP",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_15"
+  },
+  "USDCNH": {
+   "type": "forex",
+   "description": "US Dollar vs offshore Chinese Renminbi",
+   "currency": "CNH",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_05"
+  },
+  "USDCNY": {
+   "type": "forex",
+   "description": "US Dollar vs Yuan Renminbi",
+   "currency": "CNY",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_16"
+  },
+  "USDCOP": {
+   "type": "forex",
+   "description": "US Dollar vs Colombian Peso",
+   "currency": "COP",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_17"
+  },
+  "USDCZK": {
+   "type": "forex",
+   "description": "US Dollar vs Czech Koruna",
+   "currency": "CZK",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_01"
+  },
+  "USDDKK": {
+   "type": "forex",
+   "description": "US Dollar vs Danish Krona",
+   "currency": "DKK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_01"
+  },
+  "USDHKD": {
+   "type": "forex",
+   "description": "US Dollar vs Hong Kong Dollar",
+   "currency": "HKD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_01"
+  },
+  "USDHRK": {
+   "type": "forex",
+   "description": "US Dollar vs Croatian Kuna",
+   "currency": "HRK",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_18"
+  },
+  "USDHUF": {
+   "type": "forex",
+   "description": "US Dollar vs Forint",
+   "currency": "HUF",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_03"
+  },
+  "USDIDR": {
+   "type": "forex",
+   "description": "US Dollar vs Rupiah",
+   "currency": "IDR",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_05"
+  },
+  "USDILS": {
+   "type": "forex",
+   "description": "US Dollar vs New Israeli Shekel",
+   "currency": "ILS",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_07"
+  },
+  "USDINR": {
+   "type": "forex",
+   "description": "US Dollar vs Indian Rupee",
+   "currency": "INR",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_08"
+  },
+  "USDISK": {
+   "type": "forex",
+   "description": "US Dollar vs Iceland Krona",
+   "currency": "ISK",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_05"
+  },
+  "USDJPY": {
+   "type": "forex",
+   "description": "US Dollar / Japanese Yen",
+   "currency": "JPY",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_01"
+  },
+  "USDKRW": {
+   "type": "forex",
+   "description": "US Dollar vs South Korea Won",
+   "currency": "KRW",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_03"
+  },
+  "USDKWD": {
+   "type": "forex",
+   "description": "US Dollar vs Kuwaiti Dinar",
+   "currency": "KWD",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_19"
+  },
+  "USDMXN": {
+   "type": "forex",
+   "description": "US Dollar vs Mexican Peso",
+   "currency": "MXN",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_01"
+  },
+  "USDMYR": {
+   "type": "forex",
+   "description": "US Dollar vs Malaysian Ringgit",
+   "currency": "MYR",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_20"
+  },
+  "USDNOK": {
+   "type": "forex",
+   "description": "US Dollar vs Norwegian Krona",
+   "currency": "NOK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_01"
+  },
+  "USDPHP": {
+   "type": "forex",
+   "description": "US Dollar vs Philippine Peso",
+   "currency": "PHP",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_21"
+  },
+  "USDPLN": {
+   "type": "forex",
+   "description": "US Dollar vs Zloty",
+   "currency": "PLN",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_01"
+  },
+  "USDRON": {
+   "type": "forex",
+   "description": "US Dollar vs Romanian Leu New",
+   "currency": "RON",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_03"
+  },
+  "USDRUB": {
+   "type": "forex",
+   "description": "US Dollar vs Russian Ruble",
+   "currency": "RUB",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_22"
+  },
+  "USDSAR": {
+   "type": "forex",
+   "description": "US Dollar vs Saudi Riyal",
+   "currency": "SAR",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_23"
+  },
+  "USDSEK": {
+   "type": "forex",
+   "description": "US Dollar vs Swedish Krona",
+   "currency": "SEK",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_01"
+  },
+  "USDSGD": {
+   "type": "forex",
+   "description": "US Dollar vs Singapore Dollar",
+   "currency": "SGD",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_01"
+  },
+  "USDTHB": {
+   "type": "forex",
+   "description": "US Dollar vs Thai Baht",
+   "currency": "THB",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_05"
+  },
+  "USDTRY": {
+   "type": "forex",
+   "description": "US Dollar / Turkish Lira",
+   "currency": "TRY",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_01"
+  },
+  "USDTWD": {
+   "type": "forex",
+   "description": "US Dollar vs New Taiwan Dollar",
+   "currency": "TWD",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_05"
+  },
+  "USDUAH": {
+   "type": "forex",
+   "description": "US Dollar vs Hryvnia",
+   "currency": "UAH",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_24"
+  },
+  "USDZAR": {
+   "type": "forex",
+   "description": "US Dollar vs South African Rand",
+   "currency": "ZAR",
+   "mintick": 1e-05,
+   "pricescale": 100000,
+   "pointvalue": 1.0,
+   "basecurrency": "USD",
+   "profile": "week_01"
+  },
+  "USOIL": {
+   "type": "commodity",
+   "description": "Crude Oil",
+   "currency": "USD",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "profile": "week_02"
+  },
+  "USTEC": {
+   "type": "index",
+   "description": "US Tech 100 Index",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "week_02"
+  },
+  "USTEC_X100": {
+   "type": "index",
+   "description": "US Tech 100 Index",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "week_02"
+  },
+  "XAGAUD": {
+   "type": "commodity",
+   "description": "Silver vs Australian Dollar",
+   "currency": "AUD",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "XAG",
+   "profile": "week_02"
+  },
+  "XAGEUR": {
+   "type": "commodity",
+   "description": "Silver vs Euro",
+   "currency": "EUR",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "XAG",
+   "profile": "week_02"
+  },
+  "XAGGBP": {
+   "type": "commodity",
+   "description": "Silver vs Great Britain Pound",
+   "currency": "GBP",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "XAG",
+   "profile": "week_02"
+  },
+  "XAGJPY": {
+   "type": "commodity",
+   "description": "Silver vs Japanese Yen",
+   "currency": "JPY",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "basecurrency": "XAG",
+   "profile": "week_25"
+  },
+  "XAGUSD": {
+   "type": "commodity",
+   "description": "Silver / US Dollar",
+   "currency": "USD",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "XAG",
+   "profile": "week_02"
+  },
+  "XALUSD": {
+   "type": "commodity",
+   "description": "Aluminum vs US Dollar",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "basecurrency": "XAL",
+   "profile": "week_06"
+  },
+  "XAUAUD": {
+   "type": "commodity",
+   "description": "Gold vs Australian Dollar",
+   "currency": "AUD",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "XAU",
+   "profile": "week_02"
+  },
+  "XAUEUR": {
+   "type": "commodity",
+   "description": "Gold vs Euro",
+   "currency": "EUR",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "XAU",
+   "profile": "week_02"
+  },
+  "XAUGBP": {
+   "type": "commodity",
+   "description": "Gold vs Great Britain Pound",
+   "currency": "GBP",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "XAU",
+   "profile": "week_02"
+  },
+  "XAUUSD": {
+   "type": "commodity",
+   "description": "Gold / US Dollar",
+   "currency": "USD",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "XAU",
+   "profile": "week_02"
+  },
+  "XCUUSD": {
+   "type": "commodity",
+   "description": "Copper vs US Dollar",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "basecurrency": "XCU",
+   "profile": "week_06"
+  },
+  "XNGUSD": {
+   "type": "commodity",
+   "description": "Natural Gas vs US Dollar",
+   "currency": "USD",
+   "mintick": 0.0001,
+   "pricescale": 10000,
+   "pointvalue": 1.0,
+   "basecurrency": "XNG",
+   "profile": "week_02"
+  },
+  "XNIUSD": {
+   "type": "commodity",
+   "description": "Nickel vs US Dollar",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "basecurrency": "XNI",
+   "profile": "week_06"
+  },
+  "XPBUSD": {
+   "type": "commodity",
+   "description": "Lead vs US Dollar",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "basecurrency": "XPB",
+   "profile": "week_06"
+  },
+  "XPDUSD": {
+   "type": "commodity",
+   "description": "Palladium",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "basecurrency": "XPD",
+   "profile": "week_02"
+  },
+  "XPTUSD": {
+   "type": "commodity",
+   "description": "Platinum",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "basecurrency": "XPT",
+   "profile": "week_02"
+  },
+  "XZNUSD": {
+   "type": "commodity",
+   "description": "Zinc vs US Dollar",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "basecurrency": "XZN",
+   "profile": "week_06"
+  },
+  "ZARJPY": {
+   "type": "forex",
+   "description": "South African Rand vs Japanese Yen",
+   "currency": "JPY",
+   "mintick": 0.001,
+   "pricescale": 1000,
+   "pointvalue": 1.0,
+   "basecurrency": "ZAR",
+   "profile": "week_01"
+  }
+ }
+}
