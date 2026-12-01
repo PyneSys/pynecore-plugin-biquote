@@ -11,7 +11,7 @@ pynecore_biquote = ["biquote_symbols.json"]
 
 [project]
 name = "pynesys-pynecore-biquote"
-version = "0.9.0"
+version = "0.9.1"
 description = "Biquote market data (forex, indices, commodities) integration for PyneCore"
 authors = [{ name = "PYNESYS LLC", email = "hello@pynesys.com" }]
 readme = "README.md"
