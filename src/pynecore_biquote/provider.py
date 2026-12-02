@@ -95,7 +95,40 @@ def _epoch_ms(moment: datetime) -> int:
 
 
 class Biquote(LiveProviderPlugin[BiquoteConfig]):
-    """Biquote market data for PyneCore: history download and live quotes."""
+    """Biquote market data plugin for PyneCore.
+
+    Biquote (https://biquote.io) is a free market-data service for forex, stock
+    index and commodity CFD prices. It needs no account and no API key, so a script
+    can run live on real market prices without opening a broker account.
+
+    This is a data provider only: historical OHLCV download and live quote
+    streaming. There is no broker side, so a strategy on this feed trades in
+    paper mode and PyneCore's own broker emulator simulates the fills.
+
+    Best suited to forward testing and live paper trading. Biquote keeps only a
+    short window of bars per timeframe (about 300 one-minute bars, a week of
+    hourly bars and roughly a year and a half of daily bars), so a backtest is
+    short, and an indicator with a long period gets little warm-up on the
+    intraday timeframes.
+
+    What the feed is:
+
+    - Mid prices: bars are built from the mid of bid and ask, so paper fills do
+      not see the spread.
+    - Tick volume: the feed has no traded volume; a bar's volume is the number of
+      quotes it was built from.
+    - Timeframes: 1, 5, 15, 30, 60, 240 minutes and 1D.
+    - Symbols: forex pairs, indices and commodities by Biquote's own names
+      (EURUSD, XAUUSD, DE30, US500). A TradingView prefix on a forex or metal
+      symbol (FX:EURUSD) is stripped; indices are mapped in the plugin's
+      symbol_map setting, because a CFD is not the cash index.
+    - Live bars are built from every quote of Biquote's streaming hub and match
+      the service's own history bar for bar.
+
+    The service is free and runs without a service-level agreement: it can
+    change, slow down or stop at any time, and its prices are indicative.
+    Market data by biquote.
+    """
 
     Config = BiquoteConfig
 
