@@ -130,6 +130,8 @@ class Biquote(LiveProviderPlugin[BiquoteConfig]):
     Market data by biquote.
     """
 
+    plugin_name = "Biquote"
+
     Config = BiquoteConfig
 
     fetch_all_by_default = True
