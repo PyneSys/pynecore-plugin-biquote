@@ -7,6 +7,30 @@
     [
      "sun",
      "17:00",
+     "mon",
+     "17:00"
+    ],
+    [
+     "mon",
+     "17:00",
+     "tue",
+     "17:00"
+    ],
+    [
+     "tue",
+     "17:00",
+     "wed",
+     "17:00"
+    ],
+    [
+     "wed",
+     "17:00",
+     "thu",
+     "17:00"
+    ],
+    [
+     "thu",
+     "17:00",
      "fri",
      "17:00"
     ]
@@ -53,6 +77,30 @@
     [
      "sun",
      "18:00",
+     "mon",
+     "17:00"
+    ],
+    [
+     "mon",
+     "17:00",
+     "tue",
+     "17:00"
+    ],
+    [
+     "tue",
+     "17:00",
+     "wed",
+     "17:00"
+    ],
+    [
+     "wed",
+     "17:00",
+     "thu",
+     "17:00"
+    ],
+    [
+     "thu",
+     "17:00",
      "fri",
      "17:00"
     ]
@@ -99,6 +147,30 @@
     [
      "sun",
      "19:00",
+     "mon",
+     "17:00"
+    ],
+    [
+     "mon",
+     "17:00",
+     "tue",
+     "17:00"
+    ],
+    [
+     "tue",
+     "17:00",
+     "wed",
+     "17:00"
+    ],
+    [
+     "wed",
+     "17:00",
+     "thu",
+     "17:00"
+    ],
+    [
+     "thu",
+     "17:00",
      "fri",
      "17:00"
     ]
@@ -180,6 +252,36 @@
     [
      "sun",
      "18:00",
+     "mon",
+     "17:00"
+    ],
+    [
+     "mon",
+     "17:00",
+     "tue",
+     "17:00"
+    ],
+    [
+     "tue",
+     "17:00",
+     "wed",
+     "17:00"
+    ],
+    [
+     "wed",
+     "17:00",
+     "thu",
+     "17:00"
+    ],
+    [
+     "thu",
+     "17:00",
+     "fri",
+     "17:00"
+    ],
+    [
+     "fri",
+     "17:00",
      "fri",
      "18:00"
     ]
@@ -190,6 +292,30 @@
    "spans": [
     [
      "sun",
+     "17:00",
+     "mon",
+     "17:00"
+    ],
+    [
+     "mon",
+     "17:00",
+     "tue",
+     "17:00"
+    ],
+    [
+     "tue",
+     "17:00",
+     "wed",
+     "17:00"
+    ],
+    [
+     "wed",
+     "17:00",
+     "thu",
+     "17:00"
+    ],
+    [
+     "thu",
      "17:00",
      "fri",
      "15:00"
@@ -226,6 +352,12 @@
     [
      "thu",
      "16:00",
+     "thu",
+     "17:00"
+    ],
+    [
+     "thu",
+     "17:00",
      "fri",
      "17:00"
     ]
@@ -237,6 +369,30 @@
     [
      "sun",
      "20:00",
+     "mon",
+     "17:00"
+    ],
+    [
+     "mon",
+     "17:00",
+     "tue",
+     "17:00"
+    ],
+    [
+     "tue",
+     "17:00",
+     "wed",
+     "17:00"
+    ],
+    [
+     "wed",
+     "17:00",
+     "thu",
+     "17:00"
+    ],
+    [
+     "thu",
+     "17:00",
      "fri",
      "17:00"
     ]
@@ -283,6 +439,30 @@
     [
      "mon",
      "00:00",
+     "mon",
+     "17:00"
+    ],
+    [
+     "mon",
+     "17:00",
+     "tue",
+     "17:00"
+    ],
+    [
+     "tue",
+     "17:00",
+     "wed",
+     "17:00"
+    ],
+    [
+     "wed",
+     "17:00",
+     "thu",
+     "17:00"
+    ],
+    [
+     "thu",
+     "17:00",
      "thu",
      "23:59:59"
     ],
@@ -484,6 +664,12 @@
     [
      "thu",
      "14:00",
+     "thu",
+     "17:00"
+    ],
+    [
+     "thu",
+     "17:00",
      "fri",
      "16:00"
     ]
@@ -809,6 +995,12 @@
     [
      "thu",
      "15:00",
+     "thu",
+     "17:00"
+    ],
+    [
+     "thu",
+     "17:00",
      "fri",
      "17:00"
     ],
@@ -1091,9 +1283,197 @@
      "16:00"
     ]
    ]
+  },
+  "share": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "mon",
+     "09:30",
+     "mon",
+     "16:00"
+    ],
+    [
+     "tue",
+     "09:30",
+     "tue",
+     "16:00"
+    ],
+    [
+     "wed",
+     "09:30",
+     "wed",
+     "16:00"
+    ],
+    [
+     "thu",
+     "09:30",
+     "thu",
+     "16:00"
+    ],
+    [
+     "fri",
+     "09:30",
+     "fri",
+     "16:00"
+    ]
+   ]
+  },
+  "share_morning": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "mon",
+     "06:00",
+     "mon",
+     "16:00"
+    ],
+    [
+     "tue",
+     "06:00",
+     "tue",
+     "16:00"
+    ],
+    [
+     "wed",
+     "06:00",
+     "wed",
+     "16:00"
+    ],
+    [
+     "thu",
+     "06:00",
+     "thu",
+     "16:00"
+    ],
+    [
+     "fri",
+     "06:00",
+     "fri",
+     "16:00"
+    ]
+   ],
+   "daily": "share"
+  },
+  "share_day_and_night": {
+   "timezone": "America/New_York",
+   "spans": [
+    [
+     "sun",
+     "21:00",
+     "mon",
+     "20:00"
+    ],
+    [
+     "mon",
+     "21:00",
+     "tue",
+     "20:00"
+    ],
+    [
+     "tue",
+     "21:00",
+     "wed",
+     "20:00"
+    ],
+    [
+     "wed",
+     "21:00",
+     "thu",
+     "20:00"
+    ],
+    [
+     "thu",
+     "21:00",
+     "fri",
+     "17:00"
+    ]
+   ],
+   "daily": "share"
   }
  },
  "symbols": {
+  "AAPL": {
+   "type": "stock",
+   "description": "Apple Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_day_and_night"
+  },
+  "ABBV": {
+   "type": "stock",
+   "description": "AbbVie Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "ABT": {
+   "type": "stock",
+   "description": "Abbott Laboratories",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "ADBE": {
+   "type": "stock",
+   "description": "Adobe Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "ADP": {
+   "type": "stock",
+   "description": "Automatic Data Processing, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "AMD": {
+   "type": "stock",
+   "description": "Advanced Micro Devices, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_day_and_night"
+  },
+  "AMGN": {
+   "type": "stock",
+   "description": "Amgen Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "AMT": {
+   "type": "stock",
+   "description": "American Tower Corporation (REIT)",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "AMZN": {
+   "type": "stock",
+   "description": "Amazon.com, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_day_and_night"
+  },
   "AUDCAD": {
    "type": "forex",
    "description": "Australian Dollar vs Canadian Dollar",
@@ -1252,6 +1632,105 @@
    "pricescale": 100,
    "pointvalue": 1.0,
    "profile": "week_04"
+  },
+  "AVGO": {
+   "type": "stock",
+   "description": "Broadcom Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_day_and_night"
+  },
+  "BA": {
+   "type": "stock",
+   "description": "Boeing Company (The)",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_morning"
+  },
+  "BABA": {
+   "type": "stock",
+   "description": "Alibaba Group Holding Limited",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_morning"
+  },
+  "BAC": {
+   "type": "stock",
+   "description": "Bank of America Corporation",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_morning"
+  },
+  "BB": {
+   "type": "stock",
+   "description": "BlackBerry Ltd",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_morning"
+  },
+  "BEKE": {
+   "type": "stock",
+   "description": "KE Holdings Inc",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_morning"
+  },
+  "BIDU": {
+   "type": "stock",
+   "description": "Baidu, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_morning"
+  },
+  "BIIB": {
+   "type": "stock",
+   "description": "Biogen Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "BILI": {
+   "type": "stock",
+   "description": "Bilibili Inc",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_morning"
+  },
+  "BMY": {
+   "type": "stock",
+   "description": "Bristol-Myers Squibb Company",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "C": {
+   "type": "stock",
+   "description": "Citigroup Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_morning"
   },
   "CADCHF": {
    "type": "forex",
@@ -1423,6 +1902,69 @@
    "basecurrency": "CHF",
    "profile": "week_01"
   },
+  "CHTR": {
+   "type": "stock",
+   "description": "Charter Communications, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "CMCSA": {
+   "type": "stock",
+   "description": "Comcast Corporation",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "CME": {
+   "type": "stock",
+   "description": "CME Group Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "COST": {
+   "type": "stock",
+   "description": "Costco Wholesale Corporation",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_day_and_night"
+  },
+  "CSCO": {
+   "type": "stock",
+   "description": "Cisco Systems, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "CSX": {
+   "type": "stock",
+   "description": "CSX Corporation",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "CVS": {
+   "type": "stock",
+   "description": "CVS Health Corporation",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
   "CZKPLN": {
    "type": "forex",
    "description": "Czech Koruna vs Zloty",
@@ -1510,6 +2052,33 @@
    "pricescale": 1000,
    "pointvalue": 1.0,
    "profile": "week_01"
+  },
+  "EBAY": {
+   "type": "stock",
+   "description": "eBay Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "EDU": {
+   "type": "stock",
+   "description": "New Oriental Education & Technology Group Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "EQIX": {
+   "type": "stock",
+   "description": "Equinix, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
   },
   "EURAUD": {
    "type": "forex",
@@ -1691,6 +2260,15 @@
    "basecurrency": "EUR",
    "profile": "week_01"
   },
+  "F": {
+   "type": "stock",
+   "description": "Ford Motor Company",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
   "FR40": {
    "type": "index",
    "description": "France 40 Index",
@@ -1699,6 +2277,24 @@
    "pricescale": 100,
    "pointvalue": 1.0,
    "profile": "week_04"
+  },
+  "FTNT": {
+   "type": "stock",
+   "description": "Fortinet, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_morning"
+  },
+  "FUTU": {
+   "type": "stock",
+   "description": "Futu Holdings Ltd",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_morning"
   },
   "GBPAUD": {
    "type": "forex",
@@ -1870,6 +2466,33 @@
    "basecurrency": "GBP",
    "profile": "week_01"
   },
+  "GILD": {
+   "type": "stock",
+   "description": "Gilead Sciences, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "GOOGL": {
+   "type": "stock",
+   "description": "Alphabet Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_day_and_night"
+  },
+  "HD": {
+   "type": "stock",
+   "description": "Home Depot, Inc. (The)",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
   "HK50": {
    "type": "index",
    "description": "Hong Kong 50 Index",
@@ -1899,6 +2522,69 @@
    "basecurrency": "HUF",
    "profile": "week_03"
   },
+  "IBM": {
+   "type": "stock",
+   "description": "International Business Machines Corporation",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "INTC": {
+   "type": "stock",
+   "description": "Intel Corporation",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_day_and_night"
+  },
+  "INTU": {
+   "type": "stock",
+   "description": "Intuit Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "IQ": {
+   "type": "stock",
+   "description": "IQIYI Inc",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "ISRG": {
+   "type": "stock",
+   "description": "Intuitive Surgical, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "JD": {
+   "type": "stock",
+   "description": "JD.com, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_morning"
+  },
+  "JNJ": {
+   "type": "stock",
+   "description": "Johnson & Johnson",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
   "JP225": {
    "type": "index",
    "description": "Japan 225 Index",
@@ -1907,6 +2593,141 @@
    "pricescale": 10,
    "pointvalue": 1.0,
    "profile": "week_02"
+  },
+  "JPM": {
+   "type": "stock",
+   "description": "J P Morgan Chase & Co",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "KO": {
+   "type": "stock",
+   "description": "Coca-Cola Company (The)",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "LI": {
+   "type": "stock",
+   "description": "Li Auto Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_morning"
+  },
+  "LIN": {
+   "type": "stock",
+   "description": "Linde plc",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "LLY": {
+   "type": "stock",
+   "description": "Eli Lilly and Company",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "LMT": {
+   "type": "stock",
+   "description": "Lockheed Martin Corporation",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "MA": {
+   "type": "stock",
+   "description": "Mastercard Incorporated",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "MCD": {
+   "type": "stock",
+   "description": "McDonalds Corporation",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "MDLZ": {
+   "type": "stock",
+   "description": "Mondelez International, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "META": {
+   "type": "stock",
+   "description": "Meta Platforms, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_day_and_night"
+  },
+  "MMM": {
+   "type": "stock",
+   "description": "3M Company",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "MO": {
+   "type": "stock",
+   "description": "Altria Group, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "MRK": {
+   "type": "stock",
+   "description": "Merck & Company, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "MS": {
+   "type": "stock",
+   "description": "Morgan Stanley",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "MSFT": {
+   "type": "stock",
+   "description": "Microsoft Corporation",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_day_and_night"
   },
   "MXNJPY": {
    "type": "forex",
@@ -1917,6 +2738,33 @@
    "pointvalue": 1.0,
    "basecurrency": "MXN",
    "profile": "week_01"
+  },
+  "NFLX": {
+   "type": "stock",
+   "description": "Netflix, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_day_and_night"
+  },
+  "NIO": {
+   "type": "stock",
+   "description": "NIO Limited",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_morning"
+  },
+  "NKE": {
+   "type": "stock",
+   "description": "Nike, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
   },
   "NOKDKK": {
    "type": "forex",
@@ -1947,6 +2795,24 @@
    "pointvalue": 1.0,
    "basecurrency": "NOK",
    "profile": "week_01"
+  },
+  "NTES": {
+   "type": "stock",
+   "description": "NetEase, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_morning"
+  },
+  "NVDA": {
+   "type": "stock",
+   "description": "NVIDIA Corporation",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_day_and_night"
   },
   "NZDCAD": {
    "type": "forex",
@@ -2088,6 +2954,51 @@
    "basecurrency": "NZD",
    "profile": "week_01"
   },
+  "ORCL": {
+   "type": "stock",
+   "description": "Oracle Corporation",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_day_and_night"
+  },
+  "PDD": {
+   "type": "stock",
+   "description": "Pinduoduo Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_morning"
+  },
+  "PEP": {
+   "type": "stock",
+   "description": "PepsiCo, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "PFE": {
+   "type": "stock",
+   "description": "Pfizer, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "PG": {
+   "type": "stock",
+   "description": "Procter & Gamble Company (The)",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
   "PLNDKK": {
    "type": "forex",
    "description": "Zloty vs Danish Krona",
@@ -2127,6 +3038,51 @@
    "pointvalue": 1.0,
    "basecurrency": "PLN",
    "profile": "week_01"
+  },
+  "PM": {
+   "type": "stock",
+   "description": "Philip Morris International Inc",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "PYPL": {
+   "type": "stock",
+   "description": "PayPal Holdings, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_morning"
+  },
+  "REGN": {
+   "type": "stock",
+   "description": "Regeneron Pharmaceuticals, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "RLX": {
+   "type": "stock",
+   "description": "RLX Technology Inc",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "SBUX": {
+   "type": "stock",
+   "description": "Starbucks Corporation",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
   },
   "SEKDKK": {
    "type": "forex",
@@ -2187,6 +3143,51 @@
    "pointvalue": 1.0,
    "profile": "week_04"
   },
+  "T": {
+   "type": "stock",
+   "description": "AT&T Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "TAL": {
+   "type": "stock",
+   "description": "TAL Education Group",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "TME": {
+   "type": "stock",
+   "description": "Tencent Music Entertainment Group",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "TMO": {
+   "type": "stock",
+   "description": "Thermo Fisher Scientific Inc",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "TMUS": {
+   "type": "stock",
+   "description": "T-Mobile US, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
   "TRYDKK": {
    "type": "forex",
    "description": "New Turkish Lira vs Danish Krona",
@@ -2217,6 +3218,24 @@
    "basecurrency": "TRY",
    "profile": "week_01"
   },
+  "TSLA": {
+   "type": "stock",
+   "description": "Tesla Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_day_and_night"
+  },
+  "TSM": {
+   "type": "stock",
+   "description": "Taiwan Semiconductor Manufacturing Company Limited",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_day_and_night"
+  },
   "UK100": {
    "type": "index",
    "description": "UK 100 Index",
@@ -2234,6 +3253,24 @@
    "pricescale": 1000,
    "pointvalue": 1.0,
    "profile": "week_12"
+  },
+  "UNH": {
+   "type": "stock",
+   "description": "UnitedHealth Group Incorporated",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "UPS": {
+   "type": "stock",
+   "description": "United Parcel Service, Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
   },
   "US30": {
    "type": "index",
@@ -2668,6 +3705,60 @@
    "pointvalue": 1.0,
    "profile": "week_02"
   },
+  "V": {
+   "type": "stock",
+   "description": "Visa Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "VIPS": {
+   "type": "stock",
+   "description": "Vipshop Holdings Ltd",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "VRTX": {
+   "type": "stock",
+   "description": "Vertex Pharmaceuticals Incorporated",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "VZ": {
+   "type": "stock",
+   "description": "Verizon Communications Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "WFC": {
+   "type": "stock",
+   "description": "Wells Fargo & Company",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
+  "WMT": {
+   "type": "stock",
+   "description": "Walmart Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
   "XAGAUD": {
    "type": "commodity",
    "description": "Silver vs Australian Dollar",
@@ -2798,6 +3889,15 @@
    "basecurrency": "XNI",
    "profile": "week_06"
   },
+  "XOM": {
+   "type": "stock",
+   "description": "Exxon Mobil Corporation",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
   "XPBUSD": {
    "type": "commodity",
    "description": "Lead vs US Dollar",
@@ -2817,6 +3917,15 @@
    "pointvalue": 1.0,
    "basecurrency": "XPD",
    "profile": "week_02"
+  },
+  "XPEV": {
+   "type": "stock",
+   "description": "XPeng Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share_morning"
   },
   "XPTUSD": {
    "type": "commodity",
@@ -2838,6 +3947,15 @@
    "basecurrency": "XZN",
    "profile": "week_06"
   },
+  "YUMC": {
+   "type": "stock",
+   "description": "Yum China Holdings, Inc",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
+  },
   "ZARJPY": {
    "type": "forex",
    "description": "South African Rand vs Japanese Yen",
@@ -2847,6 +3965,15 @@
    "pointvalue": 1.0,
    "basecurrency": "ZAR",
    "profile": "week_01"
+  },
+  "ZTO": {
+   "type": "stock",
+   "description": "ZTO Express (Cayman) Inc.",
+   "currency": "USD",
+   "mintick": 0.01,
+   "pricescale": 100,
+   "pointvalue": 1.0,
+   "profile": "share"
   }
  }
 }

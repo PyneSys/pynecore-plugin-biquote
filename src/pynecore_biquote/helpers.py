@@ -33,7 +33,7 @@ TYPES: dict[str, Literal['forex', 'index', 'commodity', 'crypto', 'stock']] = {
 }
 
 # The symbol types the provider lists: the markets the free feed is meant for.
-LISTED_TYPES = ('Forex', 'Index', 'Commodity')
+LISTED_TYPES = ('Forex', 'Index', 'Commodity', 'Stock')
 
 # The sources that quote the broker CFD feed this plugin is for. The catalogue also
 # lists aggregator sources (Turkish gold dealers, exchange futures, crypto) that are

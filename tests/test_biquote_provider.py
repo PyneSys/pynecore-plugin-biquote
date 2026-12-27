@@ -186,12 +186,12 @@ def __test_the_symbol_list_is_the_broker_feed_sorted_and_searchable__():
     def handler(request: httpx.Request) -> httpx.Response:
         kind = request.url.params['type']
         return httpx.Response(200, json=[
-            {"name": {"Forex": "EURUSD", "Index": "DE30", "Commodity": "XAUUSD"}[kind],
+            {"name": {"Forex": "EURUSD", "Index": "DE30", "Commodity": "XAUUSD", "Stock": "NVDA"}[kind],
              "source": "Broker 1",
-             "description": {"Forex": "Euro / US Dollar", "Index": "Germany 30 Index",
+             "description": {"Forex": "Euro / US Dollar", "Index": "Germany 30 Index", "Stock": "NVIDIA Corporation",
                              "Commodity": "Gold / US Dollar"}[kind]},
             {"name": f"{kind.upper()}_HRM", "source": "haremaltin", "description": "Aggregator"}])
 
     plugin = _plugin(handler=handler)
-    assert plugin.get_list_of_symbols() == ['DE30', 'EURUSD', 'XAUUSD']
+    assert plugin.get_list_of_symbols() == ['DE30', 'EURUSD', 'NVDA', 'XAUUSD']
     assert plugin.get_list_of_symbols(search_term='gold') == ['XAUUSD']

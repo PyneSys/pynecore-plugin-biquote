@@ -7,10 +7,12 @@ is quoted in euros. It also publishes no trading hours at all, only the momentar
 ``biquote_symbols.json`` (written by ``scripts/measure_symbols.py`` from the
 service's own bars): price grid, currency and a trading-hours *profile*.
 
-A profile is the symbol's regular week as a list of continuous spans in one
-timezone: ``["sun", "17:00", "fri", "17:00"]`` is a market open from Sunday 17:00
-to Friday 17:00. :func:`week_spans_to_session` turns spans into the interval and
-marker lists a :class:`~pynecore.core.syminfo.SymInfo` carries.
+A profile is the symbol's regular week as a list of spans in one timezone, at least
+one per trading day: ``["sun", "17:00", "mon", "17:00"]`` is Monday's session of a forex
+pair. :func:`week_spans_to_session` turns spans into the interval and marker lists a
+:class:`~pynecore.core.syminfo.SymInfo` carries. The daily chart of a US share follows the
+exchange's own hours, whatever longer hours it is quoted in: such a profile names the one
+of its daily bars (``daily``).
 
 The same file is read by the web twin of this plugin, so the two sides cannot
 drift apart.
@@ -33,13 +35,14 @@ MAX_DECIMALS = 8
 _DAYS = {'mon': 0, 'tue': 1, 'wed': 2, 'thu': 3, 'fri': 4, 'sat': 5, 'sun': 6}
 _END_OF_DAY = time(23, 59, 59)
 _START_OF_DAY = time(0, 0, 0)
+_WEEK_SECONDS = 7 * 86_400
 
 SymbolType = Literal['forex', 'index', 'commodity', 'crypto', 'stock']
 
 
 @dataclass(frozen=True)
 class SessionSpan:
-    """A continuous open stretch of the weekly template, in the profile's timezone."""
+    """A session of the weekly template, at most a day long, in the profile's timezone."""
     start_day: int
     start: time
     end_day: int
@@ -51,6 +54,8 @@ class SessionProfile:
     """The regular trading week of a group of symbols."""
     timezone: str
     spans: tuple[SessionSpan, ...]
+    daily: str | None = None
+    """The profile of the symbol's daily bars, when it is another one."""
 
 
 @dataclass(frozen=True)
@@ -73,6 +78,15 @@ class SymbolTable:
     symbols: dict[str, SymbolEntry]
     profiles: dict[str, SessionProfile]
 
+    def profile_of(self, entry: SymbolEntry, *, daily: bool) -> SessionProfile:
+        """The trading hours of a symbol's bars.
+
+        :param entry: The symbol.
+        :param daily: Whether the bars are daily ones.
+        """
+        profile = self.profiles[entry.profile]
+        return self.profiles[profile.daily] if daily and profile.daily else profile
+
 
 def _parse_time(text: str) -> time:
     return time.fromisoformat(text)
@@ -90,7 +104,8 @@ def parse_table(data: dict) -> SymbolTable:
     :raises ValueError: If a symbol names a profile that is not defined.
     """
     profiles = {
-        name: SessionProfile(raw['timezone'], tuple(_parse_span(span) for span in raw['spans']))
+        name: SessionProfile(raw['timezone'], tuple(_parse_span(span) for span in raw['spans']),
+                             raw.get('daily'))
         for name, raw in data['profiles'].items()
     }
     symbols: dict[str, SymbolEntry] = {}
@@ -112,34 +127,39 @@ def load_symbol_table() -> SymbolTable:
     return parse_table(json.loads(text))
 
 
+def _week_second(day: int, clock: time) -> int:
+    return day * 86_400 + clock.hour * 3600 + clock.minute * 60 + clock.second
+
+
 def week_spans_to_session(spans: tuple[SessionSpan, ...]) -> tuple[
         list[SymInfoInterval], list[SymInfoSession], list[SymInfoSession]]:
     """Convert a weekly span template into SymInfo's session lists.
 
-    A span that runs across midnight becomes one interval per local day, since
-    PyneCore's session check matches an interval to the weekday it starts on.
-    Only the real boundaries of a span get a start / end marker, never the
-    midnight splits.
+    A span becomes one interval under the weekday it starts on, as TradingView states
+    it: ``17:00-17:00`` is a forex day that opens the evening before. The runtime tells
+    from an interval that crosses midnight that its evening belongs to the next trading
+    day, so a session is never split at midnight.
 
     :param spans: The weekly spans, in the symbol's timezone.
     :return: ``(opening_hours, session_starts, session_ends)``.
-    :raises ValueError: If a span ends exactly at midnight, which the split cannot
-        express; state such an end as ``23:59:59`` of the previous day.
+    :raises ValueError: If a span is longer than a day, which an interval cannot express.
     """
     opening_hours: list[SymInfoInterval] = []
     starts: list[SymInfoSession] = []
     ends: list[SymInfoSession] = []
     for span in spans:
-        if span.end == _START_OF_DAY:
-            raise ValueError("a session span must not end at midnight")
+        length = (_week_second(span.end_day, span.end) - _week_second(span.start_day, span.start)) % _WEEK_SECONDS
+        if not 0 < length <= 86_400:
+            raise ValueError(f"a session span must not be longer than a day: {span}")
         starts.append(SymInfoSession(day=span.start_day, time=span.start))
         ends.append(SymInfoSession(day=span.end_day, time=span.end))
-        day, begin = span.start_day, span.start
-        while not (day == span.end_day and begin < span.end):
-            opening_hours.append(SymInfoInterval(day=day, start=begin, end=_END_OF_DAY))
-            day, begin = (day + 1) % 7, _START_OF_DAY
-        opening_hours.append(SymInfoInterval(day=day, start=begin, end=span.end))
+        opening_hours.append(SymInfoInterval(day=span.start_day, start=span.start, end=span.end))
     return opening_hours, starts, ends
+
+
+#: Open around the clock: the hours of a symbol nobody measured
+ALL_WEEK = SessionProfile('UTC', tuple(
+    SessionSpan(day, _START_OF_DAY, day, _END_OF_DAY) for day in range(7)))
 
 
 def measure_decimals(prices: list[float]) -> int:

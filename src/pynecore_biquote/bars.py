@@ -17,6 +17,7 @@ from pynecore.types.ohlcv import OHLCV
 
 from .exceptions import BiquoteError
 from .helpers import parse_wire_time
+from .grid import BarGrid
 from .rest import RestBar
 
 
@@ -49,17 +50,13 @@ def parse_tick(payload: dict) -> Tick:
 
 
 class TickBarBuilder:
-    """Builds the forming bar of one timeframe from a quote stream.
+    """Builds the forming bar of one timeframe from a quote stream."""
 
-    Bar slots lie on the UTC grid of the timeframe (``1d`` bars open at 00:00 UTC,
-    ``4h`` bars at 00, 04, 08 ... UTC), which is how the service cuts its bars.
-    """
-
-    def __init__(self, timeframe_ms: int) -> None:
+    def __init__(self, grid: BarGrid) -> None:
         """
-        :param timeframe_ms: Bar length in milliseconds.
+        :param grid: Where the bars start and end.
         """
-        self._timeframe_ms = timeframe_ms
+        self._grid = grid
         self._floor: int | None = None
         self._seeded_slot: int | None = None
         self._open_time: int | None = None
@@ -71,7 +68,7 @@ class TickBarBuilder:
 
     def slot_open(self, time_ms: int) -> int:
         """Open time of the bar slot a moment falls in."""
-        return time_ms - time_ms % self._timeframe_ms
+        return self._grid.slot(time_ms).open
 
     def seed(self, bar: RestBar) -> None:
         """Start from the history's forming bar, so a stream that joined mid-bar

@@ -13,29 +13,12 @@ from pynecore_biquote.symbols import (
 )
 
 
-def __test_a_span_across_midnights_splits_into_one_interval_per_local_day__():
-    spans = (SessionSpan(6, time(17, 0), 4, time(17, 0)),)  # Sunday 17:00 -> Friday 17:00
+def __test_a_session_across_midnight_stays_one_interval__():
+    spans = (SessionSpan(6, time(17, 0), 0, time(17, 0)), SessionSpan(0, time(18, 0), 1, time(17, 0)))
     opening, starts, ends = week_spans_to_session(spans)
-    assert opening[0] == SymInfoInterval(6, time(17, 0), time(23, 59, 59))
-    assert opening[1:5] == [SymInfoInterval(day, time(0, 0), time(23, 59, 59)) for day in range(4)]
-    assert opening[5] == SymInfoInterval(4, time(0, 0), time(17, 0))
-    assert len(opening) == 6
-
-
-def __test_only_the_real_boundaries_of_a_span_are_session_markers__():
-    spans = (SessionSpan(6, time(17, 0), 4, time(17, 0)),)
-    _, starts, ends = week_spans_to_session(spans)
-    assert starts == [SymInfoSession(6, time(17, 0))]
-    assert ends == [SymInfoSession(4, time(17, 0))]
-
-
-def __test_a_daily_break_makes_one_span_per_trading_day__():
-    spans = (SessionSpan(0, time(18, 0), 1, time(17, 0)), SessionSpan(1, time(18, 0), 2, time(17, 0)))
-    opening, starts, ends = week_spans_to_session(spans)
-    assert [(i.day, i.start, i.end) for i in opening] == [
-        (0, time(18, 0), time(23, 59, 59)), (1, time(0, 0), time(17, 0)),
-        (1, time(18, 0), time(23, 59, 59)), (2, time(0, 0), time(17, 0))]
-    assert len(starts) == len(ends) == 2
+    assert opening == [SymInfoInterval(6, time(17, 0), time(17, 0)), SymInfoInterval(0, time(18, 0), time(17, 0))]
+    assert starts == [SymInfoSession(6, time(17, 0)), SymInfoSession(0, time(18, 0))]
+    assert ends == [SymInfoSession(0, time(17, 0)), SymInfoSession(1, time(17, 0))]
 
 
 def __test_a_span_inside_one_day_is_one_interval__():
@@ -43,9 +26,9 @@ def __test_a_span_inside_one_day_is_one_interval__():
     assert opening == [SymInfoInterval(0, time(1, 0), time(11, 0))]
 
 
-def __test_a_span_ending_at_midnight_is_refused__():
+def __test_a_span_longer_than_a_day_is_refused__():
     with pytest.raises(ValueError):
-        week_spans_to_session((SessionSpan(0, time(1, 0), 1, time(0, 0)),))
+        week_spans_to_session((SessionSpan(6, time(17, 0), 4, time(17, 0)),))
 
 
 def __test_the_price_grid_is_the_finest_decimal_of_the_series__():
@@ -77,3 +60,12 @@ def __test_the_majors_and_the_dax_carry_the_measured_values__():
     assert (eurusd.type, eurusd.currency, eurusd.basecurrency, eurusd.pricescale) == (
         'forex', 'USD', 'EUR', 100000)
     assert (de30.type, de30.currency, de30.pricescale) == ('index', 'EUR', 10)
+
+
+def __test_a_share_has_the_exchange_hours_on_its_daily_chart_only__():
+    table = load_symbol_table()
+    nvda = table.symbols['NVDA']
+    assert (nvda.type, nvda.currency, nvda.pricescale) == ('stock', 'USD', 100)
+    assert table.profile_of(nvda, daily=False).spans[0] == SessionSpan(6, time(21, 0), 0, time(20, 0))
+    assert table.profile_of(nvda, daily=True).spans[0] == SessionSpan(0, time(9, 30), 0, time(16, 0))
+    assert table.profile_of(table.symbols['ABT'], daily=False) == table.profile_of(nvda, daily=True)

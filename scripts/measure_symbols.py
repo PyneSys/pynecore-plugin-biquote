@@ -13,7 +13,11 @@ curated table is measured from the service's own bars:
   (the service cuts its week at 17:00 New York, which the data confirms): Monday to
   Thursday are pooled by majority, so a one-off feed outage does not become a
   session break, and Friday, Saturday and Sunday are merged as a union, so a
-  holiday's early close does not shorten the regular week.
+  holiday's early close does not shorten the regular week. A market open for more than
+  a day at a stretch is cut where the trading day turns, at 17:00 New York;
+* a US share is quoted in cents and its hours are one of three kinds
+  (:data:`SHARE_HOURS`), measured from the 30-minute bars of a longer history than the
+  service keeps. Its daily chart has the exchange's own hours, as on TradingView.
 
 Run from the plugin directory::
 
@@ -32,6 +36,7 @@ import sys
 from collections import Counter, defaultdict
 from datetime import UTC, date, datetime
 from pathlib import Path
+from time import time
 from zoneinfo import ZoneInfo
 
 from pynecore_biquote.helpers import HUB_URL, LISTED_TYPES, QUOTED_WITHIN_DAYS, TARGET_SOURCES, TYPES
@@ -59,6 +64,30 @@ INDEX_CURRENCY = {
 # Metals and industrial commodities quoted as ``X<METAL><CURRENCY>``
 METAL_PREFIX = 'X'
 
+# Where a trading day ends and the next begins in a market that does not stop between them
+DAY_TURN_HOUR = 17
+
+# The weekly hours of US shares in New York time, and the shares quoted beyond the
+# exchange's hours. Measured from the PyneSys history on 2026-12-27; a share that is not
+# listed here counts as one quoted in the exchange's hours.
+SHARE_PROFILE = 'share'
+SHARE_HOURS: dict[str, list[list[str]]] = {
+    SHARE_PROFILE: [[day, '09:30', day, '16:00'] for day in ('mon', 'tue', 'wed', 'thu', 'fri')],
+    'share_morning': [[day, '06:00', day, '16:00'] for day in ('mon', 'tue', 'wed', 'thu', 'fri')],
+    'share_day_and_night': [
+        ['sun', '21:00', 'mon', '20:00'], ['mon', '21:00', 'tue', '20:00'], ['tue', '21:00', 'wed', '20:00'],
+        ['wed', '21:00', 'thu', '20:00'], ['thu', '21:00', 'fri', '17:00']],
+}
+SHARE_PROFILE_OF = {
+    **dict.fromkeys('BA BABA BAC BB BEKE BIDU BILI C FTNT FUTU JD LI NIO NTES PDD PYPL XPEV'.split(),
+                    'share_morning'),
+    **dict.fromkeys('AAPL AMD AMZN AVGO COST GOOGL INTC META MSFT NFLX NVDA ORCL TSLA TSM'.split(),
+                    'share_day_and_night'),
+}
+SHARE_DECIMALS = 2
+# The service lists shares it no longer quotes, whatever ``quotedWithinDays`` asks
+SHARE_QUIET_DAYS = 7
+
 # Seconds the quote stream is sampled, and the quotes a symbol needs for its sampled grid
 # to count (a quote ending in a zero hides a decimal, so one quote proves nothing).
 SAMPLE_SECONDS = 60
@@ -80,6 +109,9 @@ def classify(item: dict) -> tuple[str, str | None, str | None] | None:
         if len(name) != 6 or name[:3] not in ISO_CURRENCIES or name[3:] not in ISO_CURRENCIES:
             return None
         return kind, name[3:], name[:3]
+    if kind == 'stock':
+        # The catalogue files a few currency pairs under shares
+        return None if len(name) == 6 else (kind, 'USD', None)
     if kind == 'index':
         return kind, INDEX_CURRENCY.get(name, item['currency']), None
     if len(name) == 6 and name.startswith(METAL_PREFIX) and name[3:] in ISO_CURRENCIES:
@@ -137,7 +169,39 @@ def cells_to_spans(cells: set[int]) -> list[list[str]]:
             and spans[-1][2] == 'sun':
         last = spans.pop()
         spans[0][:2] = last[:2]
-    return spans
+    return [piece for span in spans for piece in cut_at_day_turn(span)]
+
+
+def cut_at_day_turn(span: list[str]) -> list[list[str]]:
+    """Cut a span longer than a day into one piece per trading day.
+
+    The forex week runs from Sunday to Friday without a stop, but it is five trading
+    days, each from 17:00 to 17:00 New York. A runtime can only tell which day an
+    evening bar belongs to when every trading day is a session of its own.
+    """
+    first, last = WEEKDAY_NAMES.index(span[0]), WEEKDAY_NAMES.index(span[2])
+    begin = first * 24 + int(span[1][:2])
+    end = last * 24 + (24 if span[3] == '23:59:59' else int(span[3][:2]))
+    if end <= begin:
+        end += 168
+    pieces: list[list[str]] = []
+    turn = begin - begin % 24 + DAY_TURN_HOUR
+    if turn <= begin:
+        turn += 24
+    start_day, start = span[:2]
+    while end - begin > 24:
+        day = WEEKDAY_NAMES[turn // 24 % 7]
+        pieces.append([start_day, start, day, f'{DAY_TURN_HOUR:02d}:00'])
+        start_day, start, begin = day, f'{DAY_TURN_HOUR:02d}:00', turn
+        turn += 24
+    pieces.append([start_day, start, span[2], span[3]])
+    return pieces
+
+
+def share_is_quoted(rest: BiquoteRest, name: str) -> bool:
+    """Whether the service still has fresh bars of a share."""
+    bars = rest.ohlc(name, '1d', limit=1)
+    return bool(bars) and bars[-1].timestamp / 1000 > time() - SHARE_QUIET_DAYS * 86_400
 
 
 async def sample_quotes(names: list[str]) -> dict[str, list[float]]:
@@ -164,7 +228,7 @@ def main() -> int:
     for symbol_type in LISTED_TYPES:
         for item in rest.symbols(symbol_type, QUOTED_WITHIN_DAYS):
             classified = classify(item)
-            if classified is None:
+            if classified is None or (classified[0] == 'stock' and not share_is_quoted(rest, item['name'])):
                 skipped.append(item['name'])
             else:
                 listed.append((item, classified))
@@ -178,13 +242,20 @@ def main() -> int:
         return 1
 
     print(f"sampling the quote stream of {len(listed)} symbols for {SAMPLE_SECONDS} s ...")
-    quotes = asyncio.run(sample_quotes([item['name'] for item, _ in listed]))
+    quotes = asyncio.run(sample_quotes([item['name'] for item, (kind, *_) in listed if kind != 'stock']))
 
     symbols: dict[str, dict] = {}
     profile_of: dict[str, tuple] = {}
     notes: list[str] = []
     for item, (kind, currency, base) in sorted(listed, key=lambda entry: entry[0]['name']):
         name = item['name']
+        if kind == 'stock':
+            symbols[name] = {
+                'type': kind, 'description': item['description'], 'currency': currency,
+                'mintick': 10.0 ** -SHARE_DECIMALS, 'pricescale': 10 ** SHARE_DECIMALS, 'pointvalue': 1.0,
+                'profile': SHARE_PROFILE_OF.get(name, SHARE_PROFILE),
+            }
+            continue
         hourly = rest.ohlc(name, '1h')
         prices = [price for bar in hourly + rest.ohlc(name, '5m') + rest.ohlc(name, '1d')
                   for price in (bar.open, bar.high, bar.low, bar.close)]
@@ -218,6 +289,10 @@ def main() -> int:
         profiles[label] = {'timezone': SESSION_TIMEZONE, 'spans': [list(span) for span in spans]}
         for member in members:
             symbols[member]['profile'] = label
+    for label, spans in SHARE_HOURS.items():
+        profiles[label] = {'timezone': SESSION_TIMEZONE, 'spans': spans}
+        if label != SHARE_PROFILE:
+            profiles[label]['daily'] = SHARE_PROFILE
 
     document = {
         'measured': datetime.now(UTC).strftime('%Y-%m-%d'),

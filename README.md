@@ -1,8 +1,8 @@
 # PyneCore Biquote Plugin
 
 [Biquote](https://biquote.io) market data for [PyneCore](https://pynesys.io): a
-free live and historical feed of forex, index and commodity CFD prices, with no
-account and no API key.
+free live and historical feed of forex, index, commodity and US share CFD prices, with
+no account and no API key.
 
 ## Status
 
@@ -34,6 +34,12 @@ feed, and PyneCore's own broker emulator simulates the fills.
   An indicator with a long period gets too little warm-up on the intraday timeframes.
 - **Timeframes.** Only the intervals Biquote serves: `1`, `5`, `15`, `30`, `60`, `240`
   and `1D`.
+- **Trading days.** Biquote cuts its `240` and `1D` bars at midnight UTC. The plugin builds
+  them by the market's trading day instead, as TradingView does: a forex day runs from 17:00
+  to 17:00 New York, a week has five daily bars, and Sunday evening is part of Monday. They
+  are built from the hourly bars, so before the week of hourly bars Biquote keeps, a bar is
+  Biquote's own: a UTC day stands for the trading day of its date, with Sunday's added to
+  Monday's. US shares keep Biquote's bars; their daily bars are stamped at 09:30 New York.
 - **No guarantee.** The service is free and run without a service-level agreement; it
   can change, slow down or stop at any time, and its prices are indicative.
 
@@ -58,8 +64,8 @@ automatically. Indices have no automatic match, because a CFD is not the cash in
 ## Symbols
 
 Biquote names instruments without a prefix: `EURUSD`, `XAUUSD`, `DE30`, `US500`, `USTEC`,
-`UK100`, `JP225`. The provider lists the forex, index and commodity symbols of its broker
-feed that were quoted in the last week; `pyne data` can search them.
+`UK100`, `JP225`, `NVDA`. The provider lists the forex, index, commodity and US share
+symbols of its broker feed that were quoted in the last week; `pyne data` can search them.
 
 Each listed symbol has a measured entry (price grid, currency, trading hours) in
 [`biquote_symbols.json`](src/pynecore_biquote/biquote_symbols.json), because the
@@ -68,10 +74,15 @@ one, and calls every index USD). `scripts/measure_symbols.py` rebuilds the table
 service.
 
 The trading hours are measured from the service's own bars at hour resolution, in winter
-time, in New York time. They have not yet been checked against a summer week.
+time, in New York time. A market of another region opens and closes an hour earlier or later
+in the weeks when only one of the two is on summer time; such an hour is counted to the nearest
+trading day. A share has the hours it is quoted in, which for some is nearly round the clock,
+and the exchange's hours (09:30 to 16:00) on its daily chart.
 
 ## Architecture
 
+- **Bar grid** (`grid.py`): where a bar starts and ends, and which of Biquote's bars it is
+  built from. History, the live stream and the recovery of missed closes all use it.
 - **History**: the REST `ohlc` endpoint. The forming bar is not stored, so the first live
   update never repeats a stored timestamp.
 - **Live data**: a SignalR JSON connection to the tick hub, implemented without a SignalR

@@ -1,23 +1,25 @@
 """The Biquote provider: history download, symbol info and the live stream.
 
 Biquote is a free market-data service (REST bars plus a SignalR quote stream) for
-forex, indices and commodities. It is a data source only: there is no account and
+forex, indices, commodities and US shares. It is a data source only: there is no account and
 no order routing, so a strategy trades on it in paper mode, with the fills
 simulated by PyneCore's own broker emulator.
 
-Two properties of the service shape this plugin:
+Three properties of the service shape this plugin:
 
 * **Mid prices.** Bars, on the REST side and in the stream, are built from the
   mid of bid and ask. The paper fills therefore do not see the spread.
 * **Short history.** Every interval keeps a fixed, short window of bars (a day or
   a few days of minutes, about a year and a half of daily bars). A warm-up reaches
   back no further, and the plugin says so when a request asked for more.
+* **UTC days.** The service cuts its 4-hour and daily bars by the UTC clock, not by the
+  trading day; :mod:`~pynecore_biquote.grid` builds them as TradingView does.
 """
 import asyncio
 import logging
 from collections import deque
 from collections.abc import Callable
-from datetime import UTC, datetime, time
+from datetime import UTC, datetime
 from time import monotonic, time as epoch_time
 
 from pynecore.core.plugin import LiveProviderPlugin, override
@@ -33,6 +35,7 @@ from .exceptions import (
     BiquoteSymbolError,
     BiquoteUnsupportedTimeframeError,
 )
+from .grid import DAILY, HOURLY, BarGrid, ClockGrid, SessionGrid, build_bars, grid_of, join_history
 from .helpers import (
     HUB_SILENCE_LIMIT_S,
     HUB_WATCHDOG_TICK_S,
@@ -48,8 +51,7 @@ from .helpers import (
 from .rest import BiquoteRest, RestBar
 from .signalr import SignalRClient
 from .symbols import (
-    SessionProfile,
-    SessionSpan,
+    ALL_WEEK,
     SymbolEntry,
     load_symbol_table,
     quote_decimals_from_mids,
@@ -63,9 +65,6 @@ logger = logging.getLogger(__name__)
 # slot arrives, so a quiet symbol's last bar stays "open" for minutes after the
 # slot ended although nothing can change in it.
 FINAL_BAR_GRACE_MS = 5000
-
-# Symbols the curated table does not know trade around the clock until measured.
-_ALL_WEEK = SessionProfile('UTC', (SessionSpan(0, time(0, 0, 0), 6, time(23, 59, 59)),))
 
 
 def _wire_symbol(symbol: str) -> str:
@@ -98,7 +97,7 @@ class Biquote(LiveProviderPlugin[BiquoteConfig]):
     """Biquote market data plugin for PyneCore.
 
     Biquote (https://biquote.io) is a free market-data service for forex, stock
-    index and commodity CFD prices. It needs no account and no API key, so a script
+    index, commodity and US share CFD prices. It needs no account and no API key, so a script
     can run live on real market prices without opening a broker account.
 
     This is a data provider only: historical OHLCV download and live quote
@@ -117,9 +116,10 @@ class Biquote(LiveProviderPlugin[BiquoteConfig]):
       not see the spread.
     - Tick volume: the feed has no traded volume; a bar's volume is the number of
       quotes it was built from.
-    - Timeframes: 1, 5, 15, 30, 60, 240 minutes and 1D.
-    - Symbols: forex pairs, indices and commodities by Biquote's own names
-      (EURUSD, XAUUSD, DE30, US500). A TradingView prefix on a forex or metal
+    - Timeframes: 1, 5, 15, 30, 60, 240 minutes and 1D. The 240-minute and daily bars
+      follow the trading day, as on TradingView (a forex day starts at 17:00 New York).
+    - Symbols: forex pairs, indices, commodities and US shares by Biquote's own names
+      (EURUSD, XAUUSD, DE30, US500, NVDA). A TradingView prefix on a forex or metal
       symbol (FX:EURUSD) is stripped; indices are mapped in the plugin's
       symbol_map setting, because a CFD is not the cash index.
     - Live bars are built from every quote of Biquote's streaming hub and match
@@ -158,6 +158,7 @@ class Biquote(LiveProviderPlugin[BiquoteConfig]):
             self.symbol = _wire_symbol(self.symbol)
 
         self._rest = BiquoteRest()
+        self._grids: dict[str, BarGrid] = {}
 
         # Connection-scoped live state, rebuilt by every connect().
         self._hub: SignalRClient | None = None
@@ -215,7 +216,7 @@ class Biquote(LiveProviderPlugin[BiquoteConfig]):
 
     @override
     def get_list_of_symbols(self, *args, search_term: str | None = None) -> list[str]:
-        """The curated forex, index and commodity symbols quoted in the last week.
+        """The curated forex, index, commodity and share symbols quoted in the last week.
 
         A symbol of the service that the curated table does not list (crypto, the
         aggregator feeds) is left out: it has no measured price grid or trading hours.
@@ -239,13 +240,14 @@ class Biquote(LiveProviderPlugin[BiquoteConfig]):
         """Symbol info from the curated table; an unlisted symbol falls back to the
         service's own metadata, with the price grid measured from its bars."""
         assert self.symbol is not None
+        period = canonical_timeframe(self.timeframe) if self.timeframe else DAILY
         table = load_symbol_table()
         entry = table.symbols.get(self.symbol)
         if entry is None:
             entry = self._measured_entry(self.symbol)
-            profile = _ALL_WEEK
+            profile = ALL_WEEK
         else:
-            profile = table.profiles[entry.profile]
+            profile = table.profile_of(entry, daily=period == DAILY)
         opening_hours, session_starts, session_ends = week_spans_to_session(profile.spans)
         return SymInfo(
             prefix='BIQUOTE',
@@ -253,7 +255,7 @@ class Biquote(LiveProviderPlugin[BiquoteConfig]):
             ticker=entry.name,
             currency=entry.currency,
             basecurrency=entry.basecurrency,
-            period=canonical_timeframe(self.timeframe) if self.timeframe else '1D',
+            period=period,
             type=entry.type,
             volumetype='tick',
             mintick=entry.mintick,
@@ -287,6 +289,38 @@ class Biquote(LiveProviderPlugin[BiquoteConfig]):
 
     # --- history ------------------------------------------------------------
 
+    def bar_grid(self) -> BarGrid:
+        """Where the bars of the provider's symbol and timeframe start and end.
+
+        A symbol the curated table does not list has no known trading day, so its bars
+        stay as the service cuts them.
+        """
+        assert self.symbol is not None and self.timeframe is not None
+        timeframe = canonical_timeframe(self.timeframe)
+        grid = self._grids.get(timeframe)
+        if grid is None:
+            if self.symbol in load_symbol_table().symbols:
+                grid = grid_of(self.update_symbol_info(), timeframe)
+            else:
+                grid = ClockGrid(int(in_seconds(timeframe)) * 1000)
+            self._grids[timeframe] = grid
+        return grid
+
+    def _stored_bars(self, interval: str, from_ms: int | None, to_ms: int, page: int) -> list[RestBar]:
+        """All bars the service keeps of an interval between two moments, oldest first."""
+        assert self.symbol is not None
+        found: dict[int, RestBar] = {}
+        page_to = to_ms
+        while True:
+            chunk = self._rest.ohlc(self.symbol, interval, from_ms=from_ms, to_ms=page_to, limit=page)
+            fresh = [bar for bar in chunk if bar.timestamp not in found]
+            for bar in fresh:
+                found[bar.timestamp] = bar
+            if not fresh or len(chunk) < page:
+                break
+            page_to = chunk[0].timestamp - 1000
+        return sorted(found.values(), key=lambda bar: bar.timestamp)
+
     @override
     def download_ohlcv(self, time_from: datetime, time_to: datetime,
                        on_progress: Callable[[datetime], None] | None = None,
@@ -304,20 +338,15 @@ class Biquote(LiveProviderPlugin[BiquoteConfig]):
         to_ms = min(_epoch_ms(time_to), int(now_ms))
         page = limit or REST_BAR_LIMIT
 
-        found: dict[int, RestBar] = {}
-        page_to: int | None = to_ms
-        while True:
-            chunk = self._rest.ohlc(self.symbol, self.xchg_timeframe, from_ms=from_ms,
-                                    to_ms=page_to, limit=page)
-            fresh = [bar for bar in chunk if bar.timestamp not in found]
-            for bar in fresh:
-                found[bar.timestamp] = bar
-            if not fresh or len(chunk) < page:
-                break
-            page_to = chunk[0].timestamp - 1000
-
-        bars = sorted((bar for bar in found.values() if is_final_bar(bar, timeframe_ms, now_ms)
-                       and bar.timestamp <= to_ms), key=lambda bar: bar.timestamp)
+        grid = self.bar_grid()
+        if from_ms is not None:
+            from_ms = grid.slot(from_ms).start
+        stored = self._stored_bars(self.xchg_timeframe, from_ms, to_ms, page)
+        if isinstance(grid, SessionGrid):
+            built = join_history(self._stored_bars(HOURLY, from_ms, to_ms, page), stored, grid)
+        else:
+            built = build_bars(stored, grid)
+        bars = [bar for bar in built if self._is_final(bar, now_ms) and bar.timestamp <= to_ms]
         if from_ms is not None and bars and bars[0].timestamp > from_ms + 2 * timeframe_ms:
             logger.warning(
                 "Biquote keeps only %d %s bars of %s: the history starts at %s, not at the "
@@ -333,12 +362,16 @@ class Biquote(LiveProviderPlugin[BiquoteConfig]):
     async def backfill_closed_bars(self, symbol: str, timeframe: str,
                                    since_ms: int) -> list[OHLCV]:
         """Closed bars after ``since_ms``, straight from the REST history."""
-        interval = self.to_exchange_timeframe(timeframe)
-        timeframe_ms = int(in_seconds(canonical_timeframe(timeframe))) * 1000
+        grid = self.bar_grid()
         now_ms = epoch_time() * 1000
-        bars = await self._rest.aohlc(symbol, interval, from_ms=since_ms)
-        return [to_ohlcv(bar, is_closed=True) for bar in bars
-                if bar.timestamp > since_ms and is_final_bar(bar, timeframe_ms, now_ms)]
+        bars = await self._rest.aohlc(symbol, grid.interval or self.to_exchange_timeframe(timeframe),
+                                      from_ms=since_ms)
+        return [to_ohlcv(bar, is_closed=True) for bar in build_bars(bars, grid)
+                if bar.timestamp > since_ms and self._is_final(bar, now_ms)]
+
+    def _is_final(self, bar: RestBar, now_ms: float) -> bool:
+        """:func:`is_final_bar` of a bar built on the provider's grid."""
+        return is_final_bar(bar, self.bar_grid().slot(bar.timestamp).end - bar.timestamp, now_ms)
 
     # --- live stream --------------------------------------------------------
 
@@ -355,9 +388,9 @@ class Biquote(LiveProviderPlugin[BiquoteConfig]):
         """
         if self.symbol is None or self.timeframe is None or self.xchg_timeframe is None:
             raise RuntimeError("Biquote live streaming needs a symbol and a timeframe")
-        timeframe_ms = int(in_seconds(self.timeframe)) * 1000
+        grid = self.bar_grid()
 
-        self._builder = TickBarBuilder(timeframe_ms)
+        self._builder = TickBarBuilder(grid)
         self._seeded = False
         self._pending_ticks = []
         self._closed_bars = deque()
@@ -372,7 +405,8 @@ class Biquote(LiveProviderPlugin[BiquoteConfig]):
             await hub.start()
             await hub.invoke('Subscribe', [self.symbol])
 
-            latest = await self._rest.aohlc(self.symbol, self.xchg_timeframe, limit=1)
+            latest = build_bars(await self._rest.aohlc(
+                self.symbol, grid.interval or self.xchg_timeframe, limit=grid.sources), grid)
             if latest and latest[-1].is_open:
                 self._builder.seed(latest[-1])
             elif latest:
@@ -518,17 +552,18 @@ class Biquote(LiveProviderPlugin[BiquoteConfig]):
         """
         assert self.symbol is not None and self.xchg_timeframe is not None
         assert self.timeframe is not None
-        timeframe_ms = int(in_seconds(self.timeframe)) * 1000
+        grid = self.bar_grid()
         now_ms = epoch_time() * 1000
         try:
-            bars = await self._rest.aohlc(self.symbol, self.xchg_timeframe,
-                                          from_ms=stream_bar.timestamp)
+            bars = build_bars(await self._rest.aohlc(
+                self.symbol, grid.interval or self.xchg_timeframe,
+                from_ms=grid.slot(stream_bar.timestamp).start), grid)
         except BiquoteError as exc:
             logger.warning("The history query for the first live bar of %s failed: %s",
                            self.symbol, exc)
             bars = []
         for bar in bars:
-            if bar.timestamp == stream_bar.timestamp and is_final_bar(bar, timeframe_ms, now_ms):
+            if bar.timestamp == stream_bar.timestamp and self._is_final(bar, now_ms):
                 return to_ohlcv(bar, is_closed=True)
         logger.warning(
             "The history has no final bar at %d for %s yet: the slot stays forming and "
